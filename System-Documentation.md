@@ -1,8 +1,8 @@
-# System Documentation: Delta Green for Foundry VTT
-
 Work in Progress
 
-## Table of Contents
+This is the documentation for the Delta Green game system for Foundry VTT.
+
+## Contents
 
 1. [Agent Sheeet](#agent-sheet)
 2. [Rolls](#rolls)
