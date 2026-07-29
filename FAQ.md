@@ -2,8 +2,6 @@
 
 # Frequently Asked Questions
 
-## Key
-
 - [Type Skills Such as Art or Piloting](#type-skills)
 - [Lethality Rolls and Damage](#lethality)
 - [Breaking Point](#breaking-point)
