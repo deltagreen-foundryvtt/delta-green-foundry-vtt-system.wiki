@@ -76,4 +76,4 @@ game.deltagreen.rollItemSkillCheckMacro("Combat Dagger");
 
 ## Frequently Asked Questions
 
-[FAQs](./faqs.md)````````
+[FAQs](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/FAQ)
