@@ -14,9 +14,9 @@ This is the documentation for the Delta Green game system for Foundry VTT.
 
 The Agent sheet is divided into several tabs. For more information on the Agent sheet and examples of each tab, [see here](./agent_sheet_sample.md).
 
-![Character Sheet Skills Section Screenshot](./images/agent_sheet_program_skills_tab.webp)
-
 The system automates most of the calculations on the sheet such as maximum HP/WP/SAN. Recalculating break points can be done by clicking a button.
+
+<img width="701" height="796" alt="IMG_1783" src="https://github.com/user-attachments/assets/3fe633a0-5de4-4d42-a56d-301fc03dec38" />
 
 ### Sheet Themes
 
