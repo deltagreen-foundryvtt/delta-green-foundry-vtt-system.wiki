@@ -1,5 +1,3 @@
-# Translations
-
 Delta Green uses [Foundry VTT's built-in localization system](https://foundryvtt.com/article/localization/) to support multiple languages.
 * Localization files live in `lang/` as JSON files.
 * `en.json` is the **source of truth**. Any new strings must first appear in `en.json`.
