@@ -1,5 +1,3 @@
-# Combat
-
 to be done
 
 ## Why Does the 'Lethality' Roll Show Damage Even on a Success?
