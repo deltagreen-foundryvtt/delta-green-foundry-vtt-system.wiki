@@ -1,5 +1,3 @@
-# Home
-
 This is the documentation for the Delta Green game system for Foundry VTT.
 
 ## Contents
