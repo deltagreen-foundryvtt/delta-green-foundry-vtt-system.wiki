@@ -16,11 +16,9 @@ This is the documentation for the Delta Green game system for Foundry VTT.
 
 **Advanced Usage**
 * [Active Effects](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Active-Effects)
+* [Attribute Keys](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Attribute-Keys)
 * [Inline Rolls](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Inline-Rolls)
 * [Macros](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Macros)
 * [Stat block import](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Stat-block-import)
-
-**Development**
-* [Attribute Keys](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Attribute-Keys)
 * [System API](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/System-API)
 * [Translations](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Translations)
