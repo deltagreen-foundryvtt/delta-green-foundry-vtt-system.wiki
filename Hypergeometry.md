@@ -1,5 +1,3 @@
-# Hypergeometry
-
 to be done
 
 ## What is the Ritual Skill?
