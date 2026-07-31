@@ -43,7 +43,33 @@ This button holds the menu were you can give your statistics their distinguishin
 ### HP/WP/SAN
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-223710.png">
 
-The system automates most of the calculations on the sheet such as maximum HP/WP/SAN. Recalculating break points can be done by clicking a button.
+The HP Box contains your current and total HP and next to it there is an icon: 
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-224831.png">
+
+this indicates if the player has armor or not. Damage is still a manual calculation, so please always check how much damage a player takes for now. If a player has armor equipped it will show with this indicator by how much. for example if a person has a kevlar vest which is 3 armor, a 3 will appear when equipped indicating to take off 3 points of damage from the total. 
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-225338.png">
+
+The WP Box contains your current and total WP Points:
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-225500.png">
+
+The SAN Box contains your current san and your maximum san if impacted or not by the unnatural skill. to roll for SAN click the san lettering to do a d100 test for your san result appearing in the chat:
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-225736.png">
+
+The system automates most of the calculations on the sheet such as maximum HP/WP/SAN. 
+
+### Luck Roll
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-225856.png">
+
+clicking roll Luck will send to chat a d100 test and if you roll beneath a 50 your luck succeeds. 
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-230015.png">
+
+Recalculating break points can be done by clicking a button.
 
 <img width="701" height="796" alt="IMG_1783" src="https://github.com/user-attachments/assets/3fe633a0-5de4-4d42-a56d-301fc03dec38" />
 
