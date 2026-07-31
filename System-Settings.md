@@ -6,6 +6,9 @@ You can find the system settings within Foundry's Game Settings:
 * Click `Configure Settings` at the top of the Settings tab.
 * Click on the Delta Green section in the left sidebar of the Game Settings window.
 
+[Finding Settings.webm](https://github.com/user-attachments/assets/90c08535-9c2e-4018-8bb3-84fcd15e838d)
+
+
 ***
 
 
