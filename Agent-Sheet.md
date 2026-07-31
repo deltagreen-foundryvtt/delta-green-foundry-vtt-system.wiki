@@ -11,18 +11,15 @@ The Agent sheet is divided into several tabs.
 The front panel is designed so that you can have important rolls always available and easily accessible while you flick through other tabs.
 
 ### Display Picture
-
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-222427.png">
 
 Click the Display picture to upload your own to replace it. 
 
 ### Name and Profession
-
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-222952.png">
 This is the area where you can type and state your name and profession.
 
 ### Stat Array
-
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-222613.png">
 
 This is where you can view your statistics. The top description of the box will be how you roll your statistics. for example clicking on STR will roll STR score x5 (as per the rules). 
