@@ -16,7 +16,9 @@ The front panel is designed so that you can have important rolls always availabl
 Click the Display picture to upload your own to replace it. 
 
 ### Name and Profession
+
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-222952.png">
+
 This is the area where you can type and state your name and profession.
 
 ### Stat Array
