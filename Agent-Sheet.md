@@ -1,5 +1,3 @@
-to be done
-
 ## Agent Sheet
 
 The Agent sheet is divided into several tabs. 
