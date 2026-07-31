@@ -56,11 +56,16 @@ Decide whats best for your game pace.
 
 ## Character Sheet Style
 You can control the overall 'style' of the sheets by adjusting the system setting shown below:
-`Cowboys` gives the oldest feel, with a typewriter font and an weathered paper.
+Cowboys gives the oldest feel, with a typewriter font and an weathered paper.
+
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-215356.png">
-`Outlaw` is the middle option, with weathered paper, but a more modern font.
+
+Outlaw is the middle option, with weathered paper, but a more modern font.
+
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-215501.png">
-`Program` is the default, and gives a cleaner and brighter paper and a modern font.
+
+Program is the default, and gives a cleaner and brighter paper and a modern font.
+
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-215606.png">
 
 ***
@@ -79,10 +84,10 @@ Ticked (Alphabetical Columns):
 ### Display Tooltips
 This setting controls how and when you want your tooltips to be displayed.
  
-* `hover by default: meaning if you hover over any text that has a tooltip it will display promptly, 
+hover by default: meaning if you hover over any text that has a tooltip it will display promptly, 
 
-* `Never: if you do not want tooltips to display use this setting to never see them again.
+Never: if you do not want tooltips to display use this setting to never see them again.
 
-* `On Hover + Shift: If you want to control when tooltips are useful to you hold shift whilst hovering over expected tooltip locations and then press shift for it to display. 
+On Hover + Shift: If you want to control when tooltips are useful to you hold shift whilst hovering over expected tooltip locations and then press shift for it to display. 
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-220141.png">
