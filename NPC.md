@@ -1,1 +1,1 @@
-to be done
+This page will be updated, when the NPC sheet got updated in an upcoming system update.
