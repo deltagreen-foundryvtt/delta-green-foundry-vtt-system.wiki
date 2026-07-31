@@ -8,10 +8,10 @@ You can create items either in the Items Directory or directly on the character 
 
 ### In the Items Directory
 
-For Handlers, it’s best to create an item in the Items Directory before attempting to add it to a character sheet. This is true for several reasons:
+For Handlers, it is recommended to create items in the Items Directory before adding them to a character sheet. This offers several advantages:
 
-1. You can reuse the item among multiple actors more easily by dragging and dropping them.
-2. You can organize them in folders.
+* Items can be easily reused across multiple actors via drag and drop.  
+* They can be organized efficiently using folders.
 
 ### On the Character Sheet
 
