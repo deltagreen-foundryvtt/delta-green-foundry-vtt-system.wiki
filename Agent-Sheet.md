@@ -3,11 +3,9 @@ to be done
 ## Agent Sheet
 
 The Agent sheet is divided into several tabs. 
-
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-221415.png">
 
 ## Front Panel
-
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-221936.png">
 
 The front panel is designed so that you can have important rolls always available and easily accessible while you flick through other tabs.
