@@ -37,6 +37,7 @@ if you hover over the stat area you will be able to see this button:
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-223357.png">
 
 This button holds the menu were you can give your statistics their distinguishing features, i.e if a character has high int, maybe they study hard etc.
+
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-223546.png">
  
 ### HP/WP/SAN
