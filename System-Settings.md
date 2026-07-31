@@ -32,7 +32,7 @@ Enabling this setting allows for the personal section to have more information o
 This is only visible by the Handler and not the players.
 ## Keep Sanity Private
 If you want to keep your sanity only known to the handler enable this setting and you will only see the results as the handler and the player will see this:
-<img width="1866" height="1074" alt="image" src="https://github.com/user-attachments/assets/0ba35c48-2cd6-4969-96a7-dbc308b78c70" />
+<img width="1931" height="1108" alt="image" src="https://github.com/user-attachments/assets/7dff70c2-b089-42fc-8168-8f5eab0e33fb" />
 
 
 ## Default Skill Improvement Roll
