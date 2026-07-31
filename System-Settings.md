@@ -32,7 +32,7 @@ Enabling this setting allows for the personal section to have more information o
 This is only visible by the Handler and not the players.
 ## Keep Sanity Private
 If you want to keep your sanity only known to the handler enable this setting and you will only see the results as the handler and the player will see this:
-<img width="2709" height="1466" alt="image" src="https://github.com/user-attachments/assets/1a957ae1-b662-43e7-826e-0b7a18b85e11" />
+<img width="2727" height="1177" alt="image" src="https://github.com/user-attachments/assets/1e397e11-675e-4f86-9003-3864e387e2c2" />
 
 ## Default Skill Improvement Roll
 This Setting is to change how much a players skill improvement will be improved by when they fail a roll and at the end of the session they tally up their apply skill improvements on their sheet.
