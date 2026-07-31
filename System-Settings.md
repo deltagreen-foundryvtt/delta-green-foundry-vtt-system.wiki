@@ -13,7 +13,7 @@ You can find the system settings within Foundry's Game Settings:
 ### Auto-Mark Skill Failure
 With auto-mark skill failure, it will automatically put a check mark when a player fails a skill, with the option to revert the failure in the chat result of that skill failure. this video will demonstrate:
 
-[Auto-Mark Failure.webm](https://github.com/user-attachments/assets/a550f7b3-9c47-4cd3-adc1-782eb06a3037)
+https://github.com/user-attachments/assets/a550f7b3-9c47-4cd3-adc1-782eb06a3037
 
 
 ***
