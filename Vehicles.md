@@ -1,1 +1,12 @@
-This page will be updated, when the vehicle sheet got updated in an upcoming system update.
+In the Delta Green system vehicles are created as Actors rather than items.
+
+> [!NOTE]
+> The vehicle sheet will be completely revised as part of an upcoming system update.
+
+<img width="760" height="788" alt="Vehicle_Sheet" src="https://github.com/user-attachments/assets/f8237855-27c0-482c-82d0-ed3c56ba1461" />
+
+### Prototype Token
+
+The default token can be configured directly from the sheet via the Prototype Token option in the character sheet’s title bar.
+
+* For Details about Prototype Tokens check the [Foundry VTT website](https://foundryvtt.com/article/tokens/).
