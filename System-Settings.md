@@ -33,7 +33,7 @@ This is only visible by the Handler and not the players.
 ## Keep Sanity Private
 If you want to keep your sanity only known to the handler enable this setting and you will only see the results as the handler and the player will see this:
 
-<img width="1882" height="971" alt="private sanity" src="https://github.com/user-attachments/assets/511d1f8f-d9a4-49de-971c-d65674a5a77a" />
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-184922.png" width="600">
 
 
 
