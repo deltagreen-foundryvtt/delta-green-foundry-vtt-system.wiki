@@ -1,6 +1,6 @@
 **Getting Started**
 * [System Settings](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/System-Settings)
-* [Agent Sheet](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Agents)
+* [Agent Sheet](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Agent-Sheet)
 * [Rolling dice](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Rolling-dice)
 * [Combat](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Combat)
 * [Sanity](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Sanity)
