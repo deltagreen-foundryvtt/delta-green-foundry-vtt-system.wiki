@@ -22,7 +22,14 @@ https://github.com/user-attachments/assets/a550f7b3-9c47-4cd3-adc1-782eb06a3037
 ***
 
 ## Handler Settings
-tbd
+Handler Settings will be where most of the handler options that affect the global aspects of game-play. It will also be the area where house rules if accommodated will exist.
+### Show HyperGeometry Settings (in question due to bug/sheet display change)
+### Show Impossible Landscapes Content
+Enabling this setting allows for the personal section to have more information on the impossible lanscapes operation and its requirements. It opens up the fiels for gift, if the character has seen the yellow sign, insight and corruption. 
+
+<img width="983" height="722" alt="image" src="https://github.com/user-attachments/assets/6b4998a4-43ce-4030-ae90-73682fca4b29" />
+
+This is only visible by the Handler and not the players.
 
 ***
 
