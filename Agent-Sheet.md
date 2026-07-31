@@ -2,7 +2,42 @@ to be done
 
 ## Agent Sheet
 
-The Agent sheet is divided into several tabs. For more information on the Agent sheet and examples of each tab, [see here](./agent_sheet_sample.md).
+The Agent sheet is divided into several tabs. 
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-221415.png">
+
+## Front Panel
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-221936.png">
+
+The front panel is designed so that you can have important rolls always available and easily accessible while you flick through other tabs.
+
+### Display Picture
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-222427.png">
+
+Click the Display picture to upload your own to replace it. 
+
+### Name and Profession
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-222952.png">
+This is the area where you can type and state your name and profession.
+
+### Stat Array
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-222613.png">
+
+This is where you can view your statistics. The top description of the box will be how you roll your statistics. for example clicking on STR will roll STR score x5 (as per the rules). 
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-223208.png">
+the bottom number is where you can edit your statistics. 
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-223309.png">
+if you hover over the stat area you will be able to see this button: 
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-223357.png">
+This button holds the menu were you can give your statistics their distinguishing features, i.e if a character has high int, maybe they study hard etc.
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-223546.png">
+ 
+### HP/WP/SAN
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-223710.png">
 
 The system automates most of the calculations on the sheet such as maximum HP/WP/SAN. Recalculating break points can be done by clicking a button.
 
