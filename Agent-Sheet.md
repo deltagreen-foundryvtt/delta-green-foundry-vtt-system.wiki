@@ -135,10 +135,59 @@ Clicking stimulants will bring up another menu asking whether if you will be tak
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-235824.png">
 
-Clicking hard drugs in that sub menu will do the same thing but suppressed exhaustion for 2d6 hours.
 
 
+Clicking hard drugs in that sub menu will do the same thing but suppress exhaustion for 2d6 hours.
 
+## Skills Tab
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-000958.png">
+
+The Skills tab is where you will find and store your skill proficiencies. you can change how they are sorted via the settings menu. to roll a skill click on the skill name. it will roll a d100 test and try to match the number specified in the secondary column. 
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-001309.png">
+
+The third column is for checking failure boxes. this is important for percentage progression from failing. the amount that a player will progress can be controlled via the system settings.  the bonus will only apply if the box is checked and ready for improvements.
+
+<img width="241" height="409" alt="image" src="https://github.com/user-attachments/assets/ab3f6b5f-ed45-47f4-ac94-6c5b005863bf" />
+
+### Add Typed/Custom Skill
+
+Add Typed/Custom Skill is for adding skills that fall under the categories of art/craft/foreign language/military science/pilot/science and other where you can specify your own. 
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-001855.png">
+
+when adding a a type/custom skill it will present itself under the category then in brackets as the type of art or sub category for example.
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-002328.png">
+
+### Special Training
+
+when you click add a special training a box will present itself asking for the name for the type of special training whether that be for a particular stat or a sub training speciality for a skill and they can also be applied to existing custom skills.
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-002956.png">
+
+### Edit/Delete Typed Skills
+
+Clicking this button will enable the custom typed skills for you to edit them accordingly.
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-003159.png">
+
+### Apply Skill Improvements
+
+If any of the third column boxes are selected with the tickbox. depending on the settings you have set in your skill improvements settings. clicking apply skill improvements will apply the value set in that settings menu towards the skills selected. 
+
+you can also enable the automatic skill marking in the automation menu. 
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-003424.png">
+
+when clicking the apply skill improvements a box will appear asking if its correct as to what will happen when you apply it. 
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-003545.png">
+
+then a chat card will appear confirming the result and the skills will now improve based on the roll. 
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-003714.png">
 
 ## Compendia
 
