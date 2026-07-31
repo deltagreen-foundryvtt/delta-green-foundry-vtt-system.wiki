@@ -30,7 +30,23 @@ Enabling this setting allows for the personal section to have more information o
 <img width="983" height="722" alt="image" src="https://github.com/user-attachments/assets/6b4998a4-43ce-4030-ae90-73682fca4b29" />
 
 This is only visible by the Handler and not the players.
+## Keep Sanity Private
+If you want to keep your sanity only known to the handler enable this setting and you will only see the results as the handler and the player will see this:
+<img width="2709" height="1466" alt="image" src="https://github.com/user-attachments/assets/1a957ae1-b662-43e7-826e-0b7a18b85e11" />
 
+## Default Skill Improvement Roll
+This Setting is to change how much a players skill improvement will be improved by when they fail a roll and at the end of the session they tally up their apply skill improvements on their sheet.
+
+they range from: 
++ 1% (suggested for longer campaigns) 
++ 1d3%
++ 1d4% (recommended for one shots or two)
++ 1d4%-1
+
+<img width="791" height="680" alt="image" src="https://github.com/user-attachments/assets/c1b7167f-1d83-482d-935c-0804618463f7" />
+
+Decide whats best for your game pace. 
+ 
 ***
 
 ## Character Sheet Style
