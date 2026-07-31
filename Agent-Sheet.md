@@ -69,9 +69,33 @@ clicking roll Luck will send to chat a d100 test and if you roll beneath a 50 yo
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-230015.png">
 
-Recalculating break points can be done by clicking a button.
+***
 
-<img width="701" height="796" alt="IMG_1783" src="https://github.com/user-attachments/assets/3fe633a0-5de4-4d42-a56d-301fc03dec38" />
+## Sanity and Rest Panel
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-230257.png">
+
+In this part of the front panel youll find the sanity and rest part of the sheet both with their respective tabs.
+
+### Sanity Panel
+
+Breaking Point: in this area you will see the breaking point thats auto calculated based on your current san minus POW when you reach a breaking point you can click this button to reset to the new breaking point:
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-230833.png">
+
+it will reset to the new value based on your current stats to do with san and breaking points. Clicking resetting your breaking point will also clear your adaptions if you havnt reached three.
+
+Adaptions: In this area you will mark whenever a san loss has occured that has been specified to be violence or helplessness. if all three get clicked youll see a new message telling you, your character is now adapted to that type of adaption.
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-231154.png">
+
+Please bare in mind this doesn't roll or change your statistics as expected yet. you will have to do that manually.
+
+### Rest Panel
+
+The rest panel is where you will deal with exhaustion, rest and stimulant usage. 
+
+
 
 ### Sheet Themes
 
