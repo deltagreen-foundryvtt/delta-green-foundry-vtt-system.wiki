@@ -45,7 +45,7 @@ The HP Box contains your current and total HP and next to it there is an icon:
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-224831.png">
 
-this indicates if the player has armor or not. Damage is still a manual calculation, so please always check how much damage a player takes for now. If a player has armor equipped it will show with this indicator by how much. for example if a person has a kevlar vest which is 3 armor, a 3 will appear when equipped indicating to take off 3 points of damage from the total. 
+this indicates if the player has armor or not. Damage is still a manual calculation, so please always check how much damage a player takes for now. If a player has armor equipped it will show with this indicator by how much. for example if a person has a Kevlar vest which is 3 armor, a 3 will appear when equipped indicating to take off 3 points of damage from the total. 
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-225338.png">
 
@@ -73,17 +73,23 @@ clicking roll Luck will send to chat a d100 test and if you roll beneath a 50 yo
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-230257.png">
 
-In this part of the front panel youll find the sanity and rest part of the sheet both with their respective tabs.
+In this part of the front panel you'll find the sanity and rest part of the sheet both with their respective tabs.
 
 ### Sanity Panel
 
-Breaking Point: in this area you will see the breaking point thats auto calculated based on your current san minus POW when you reach a breaking point you can click this button to reset to the new breaking point:
+### Breaking Point 
+
+In this area you will see the breaking point that is auto calculated based on your current San minus POW when you reach a breaking point you can click this button to reset to the new breaking point:
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-230833.png">
 
-it will reset to the new value based on your current stats to do with san and breaking points. Clicking resetting your breaking point will also clear your adaptions if you havnt reached three.
+it will reset to the new value based on your current stats to do with San and breaking points. Clicking resetting your breaking point will also clear your adaptions if you haven't reached three.
 
-Adaptions: In this area you will mark whenever a san loss has occured that has been specified to be violence or helplessness. if all three get clicked youll see a new message telling you, your character is now adapted to that type of adaption.
+### Adaptions 
+
+In this area you will mark whenever a San loss has occurred that has been specified to be violence or helplessness. 
+
+If all three get clicked you'll see a new message telling you, your character is now adapted to that type of adaption.
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-231154.png">
 
@@ -93,13 +99,46 @@ Please bare in mind this doesn't roll or change your statistics as expected yet.
 
 The rest panel is where you will deal with exhaustion, rest and stimulant usage. 
 
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-232032.png">
+
+### Trigger Exhaustion
+
+Trigger Exhaustion is for putting on a player their exhaustion penalty when its applicable. clicking Trigger Exhaustion will pop up a separate box asking how much exhaustion they are taking and the mandatory will power loss roll they will have to take from inducing exhaustion.
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-232415.png">
+
+once rolled the penalty will be applied until a full rest has been taken place (more on that later). what also will occur is an active effect will enforce the ehxuation penalty until the criteria has been met to remove it. or you can remove it manually via the effects tab and clicking delete or edit the value if you made a mistake.
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-232728.png">
+
+### Penalty
+
+If a penalty occurs it will display in the penalty box, this will be generated via active effect. 
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-232911.png">
+
+### Exhaustion Suppressed
+
+This box will be ticked if you roll on stimulants which will not remove the penalty but temporarily halt it more on that later see stimulants.
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-233042.png">
+
+### Rest
+
+clicking rest will clear any exhaustion, roll your 1d6 will power recovery into the chat and automatically add that back into your wp score.
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-235159.png">
+
+### Stimulants
+
+Clicking stimulants will bring up another menu asking whether if you will be taking regular stimulants which will suppress exhaustion for 1d6 hours. this will roll in the chat, create an active effect that will manage the time its up (very useful if you use a mod that has a time function) and it will click exhaustion suppressed to bypass the penalty for the duration rolled.
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-235824.png">
+
+Clicking hard drugs in that sub menu will do the same thing but suppressed exhaustion for 2d6 hours.
 
 
-### Sheet Themes
 
-There is a system setting that controls the styling of the sheets. The current default is "Program" which gives a more modern look. To look more like the way the system looked prior to v1.3.0, choose the 'Cowboys' option.
-
-![Config Screenshot](./images/system-settings.webp)
 
 ## Compendia
 
@@ -111,7 +150,7 @@ There are also compendia which contain some of the more commonly used Items. The
 
 ![Available Compendium Items](./images/compendiums.webp)
 
-## Where are the Specialized Skills Like 'Science' and 'Pilot'?
+## Where are the Specialised Skills Like 'Science' and 'Pilot'?
 Only one 'Typed' skill is shown for an Agent by default, that being Art (Painting), and it is below all the other skills. It can be removed by clicking the trash icon inside the box for the skill. Likewise, new typed skills can be added by clicking the + button just above the section.
 
 This allows adding any number of skills as needed, without having dead space for unused skills.
