@@ -48,7 +48,12 @@ to be done
 
 ## Profession
 
-to be done
+Profession items are required for the [Agent Creation Wizard](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Agent-creation). A Profession includes the following fields:
+
+- **Profession Name:** The name of the profession.  
+- **Bonds:** The number of bond slots granted (1–5).  
+- **Description:** Details about the profession; compendium entries should reference the Agent’s Handbook (for example, “See page 21 of the Agent’s Handbook.”).  
+- **Skills:** The profession’s fixed skills and selectable skill options.
 
 ## Ritual
 
