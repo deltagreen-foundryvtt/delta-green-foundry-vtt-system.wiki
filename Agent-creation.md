@@ -44,6 +44,12 @@ Choose to roll or assign stats:
 
 ### Finish your Agent
 
-The Agent Creation Wizard is now complete. Finish your Agent by selecting an image and token, then adding personal details and equipment.
+The Agent Creation Wizard is now complete. Finish your Agent by selecting an image and adding personal details and equipment.
 
 <img width="969" alt="Agent_Creation-Wizard_08" src="https://github.com/user-attachments/assets/599900dd-4ff6-40e8-a5eb-ae5a23e7b34d" />
+
+#### Prototype Token
+
+The default token can be configured directly from the sheet via the Prototype Token option in the character sheet’s title bar.
+
+* For Details about Prototype Tokens check the [Foundry VTT website](https://foundryvtt.com/article/tokens/).
