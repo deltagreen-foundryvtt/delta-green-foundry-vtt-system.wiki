@@ -24,7 +24,7 @@ You can save an item on a character’s sheet to the Items Directory in the side
 ***
 ## Action
 
-to be done
+Action items are currently not used by the system.
 
 ## Armor
 
