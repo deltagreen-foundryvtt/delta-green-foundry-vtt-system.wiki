@@ -205,6 +205,29 @@ If you have penalties such as exhaustion it will display the skills as red and y
 
 The combat tab contains active weapons, armor and any injuries outstanding. The procedure for rolling weapons is to roll the relevant skill first, then roll the damage value if it succeeds. 
 
+### Weapon Organisation Button
+
+if you click this button in this mode it will organise by alphabetical:
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-222416.png">
+
+in this mode you cant move anything around as its automatically sorted into alphabetical order. 
+
+if you click the button again it will be sorted into manual order. i.e you can move them around at your choosing via dragging each weapon.
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-223139.png">
+
+### Weapon Search Icon
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-223240.png">
+
+clicking this button will open up a secondary menu that will pull two options from the compendium that contains the free options for melee weapons and firearms.
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-223504.png">
+
+this can be seen as a quicker way to import most popular weapons from the need to know free source compendium built into the system. 
+
+
 ### Weapons
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-181556.png">
@@ -227,3 +250,91 @@ but if you use a melee weapon it will roll unarmed combat:
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-183411.png">
 
 In this category you will see the damage values. click to roll the damage die and it will produce the result in the chat. 
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-184202.png">
+
+If a damage roll includes a lethality rating as displayed here: 
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-185505.png">
+
+You will know if a weapon has a lethality rating by it containing a percentage next to the damage dice. 
+when clicking on a weapon with a lethality rating a window will pop up asking if you want to choose between rolling just damage or go for the lethality roll. 
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-191904.png">
+
+The reason this occurs is because we do not yet have fire modes in the system yet. that will change in a future update. some guns like submachine guns and other machine guns have a semi automatic (normal damage) and full auto mode which engages the lethality rating.  
+
+once lethality rating is selected the result will look like this:
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-193907.png">
+
+The chat card will display the leathality roll which is always 2d10s added together, if they are below the lethality rating then the target dies, if over then they are added together to make the damage. 
+
+### Armor Piercing
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-194518.png">
+
+The Armor Piercing category indicates how much it can penetrate armor by the value given in this column. Currently it is not automated so you will have to manually account for it.
+
+###  Add Weapon Button
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-194729.png">
+
+Clicking this button will add a blank weapon like so :
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-194942.png">
+
+### Editing a Weapon and Deleting a Weapon
+If you click the edit icon it will open up the edit menu with fields you can fill in to customise the weapon and its parameters. 
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-195319.png">
+
+you can delete a weapon by clicking the trashcan icon.
+
+
+## Weapon Edit Panel
+ In This panel you'll find all the fields to customise your weapon.
+
+### Weapon Display Picture
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-195525.png">
+
+By Clicking this icon you can change your weapon image and upload your own image if you so wish.
+
+### Weapon Name Edit Field
+
+This is where you can name your weapons.
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-224506.png">
+
+### Expense Weapon Edit Field
+
+Here is where you can select your weapons expense category:
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-224635.png">
+
+### Weapon Equipped Field
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-224743.png">
+
+This selection is to indicate if the weapon is on the characters person at any given time. There are currently no mechanical impacts of this choice just a way to inform the player and gm of this choice.
+
+### Weapon Edit Skill Field
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-224947.png">
+ 
+This field is a drop down menu where you can select which skill or statistic can be used for the weapon, initially it will default to firearms for gun based weapons from the compendium and unarmed combat for melee weapons from the compendium. 
+
+### Weapon Edit Range Field
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-225336.png">
+
+This field is used to define the range of a weapon. it currently has no mechanical affect on the system and is purely theatre of the mind.
+
+### Weapon Edit Armor Piercing Field
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-225720.png">
+
+this field will indicate that the weapon has armor peircing as a quality, the number indicated within this field will show in the chatbox as seen as above but it is no
+
+
