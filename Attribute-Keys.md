@@ -6,7 +6,7 @@ These attribute keys are useful for macros, and anything else that interacts wit
 * Constitution: `DG.Attributes.con`
 * Dexterity: `DG.Attributes.dex`
 * Intelligence: `DG.Attributes.int`
-* Willpower: `DG.Attributes.pow`
+* Power: `DG.Attributes.pow`
 * Charisma: `DG.Attributes.cha`
 
 ## Derived Stats
