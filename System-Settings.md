@@ -96,11 +96,11 @@ You can adjust the overall look of character sheets using this setting:
 
 By default, skills are organized alphabetically in rows. Enabling this setting changes the layout to alphabetical columns.
 
-Alphabetical Rows (disabled):
+Alphabetical Rows (default):
 
  <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-215946.png">
 
-Alphabetical Columns (enabled):
+Alphabetical Columns (setting enabled):
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-220059.png">
 
