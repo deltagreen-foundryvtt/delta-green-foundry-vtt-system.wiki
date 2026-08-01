@@ -73,6 +73,9 @@ You can adjust the overall look of character sheets using this setting:
 * `Cowboys`: A vintage look with weathered paper and a typewriter-style font.  
 * `Outlaw`: A middle ground with weathered paper and a more modern font.
 
+> [!NOTE]
+> All Delta Green sheets are designed for use with the Light application theme ("Settings > Configure Settings > Core > User Interface > Applications > Light"). The Dark theme is not currently supported.
+
 Program:
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-215606.png">
