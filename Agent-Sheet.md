@@ -189,6 +189,13 @@ then a chat card will appear confirming the result and the skills will now impro
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-003714.png">
 
+### Penalties 
+
+If you have penalties such as exhaustion it will display the skills as red and you can see its calculation if you hover over with the tooltips on. this will look like so:
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-010355.png">
+
+
 ***
 
 ## Combat Tab
