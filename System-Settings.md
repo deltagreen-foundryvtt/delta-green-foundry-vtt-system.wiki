@@ -74,7 +74,7 @@ You can adjust the overall look of character sheets using this setting:
 * `Outlaw`: A middle ground with weathered paper and a more modern font.
 
 > [!NOTE]
-> All Delta Green sheets are designed for use with the Light application theme ("Settings > Configure Settings > Core > User Interface > Applications > Light"). The Dark theme is not currently supported.
+> All Delta Green sheets are designed for use with the **Light application theme** ("Settings > Configure Settings > Core > User Interface > Applications > Light"). The Dark theme is not currently supported.
 
 Program:
 
