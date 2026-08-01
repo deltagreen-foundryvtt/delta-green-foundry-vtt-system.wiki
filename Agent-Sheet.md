@@ -203,8 +203,27 @@ If you have penalties such as exhaustion it will display the skills as red and y
 
 ## Combat Tab
 
-The combat tab contains active weapons, armor and any injuries outstanding. 
+The combat tab contains active weapons, armor and any injuries outstanding. The procedure for rolling weapons is to roll the relevant skill first, then roll the damage value if it succeeds. 
 
 ### Weapons
 
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-181556.png">
 
+any items with a listed damage dice will be automatically sorted into the weapons area in the combat tab. 
+
+### Weapon Name
+
+The name category will contain the name of the weapon with a display picture identifying the type of weapon. 
+next to the weapon there is a dice roll button which will track automatically to the right skill needed to roll the d100 test to see if you succeed. for example a Medium pistol will roll firearms:
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-182139.png">
+
+but if you use a melee weapon it will roll unarmed combat:
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-182405.png">
+
+### Damage/Lethality
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-183411.png">
+
+In this category you will see the damage values. click to roll the damage die and it will produce the result in the chat. 
