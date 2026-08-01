@@ -32,7 +32,12 @@ to be done
 
 ## Bond
 
-to be done
+A Bond includes the following fields:
+
+- **Name:** The name of the Bond. 
+- **Score:** The score of the Bond. A higher score represents a stronger relationship between the agent and the bond.
+- **Relationship:** The Agent's relationship with the Bond.  
+- **Description/Developments:** Details about the Bond.  
 
 ## Effect
 
