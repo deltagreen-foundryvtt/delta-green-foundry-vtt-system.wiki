@@ -42,7 +42,7 @@ Choose to roll or assign stats:
 
 <img width="973" alt="Agent_Creation-Wizard_07" src="https://github.com/user-attachments/assets/13688d00-390e-45e6-927f-7b7397a7502e" />
 
-### Finish your Agent
+### Finishing steps
 
 The Agent Creation Wizard is now complete. Finish your Agent by selecting an image and adding personal details and equipment.
 
