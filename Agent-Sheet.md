@@ -336,6 +336,8 @@ This field is used to define the range of a weapon. it currently has no mechanic
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-225720.png">
 
-this field will indicate that the weapon has armor peircing as a quality, the number indicated within this field will show in the chatbox as seen as above but it is no
+this field will indicate that the weapon has armor piercing as a quality, the number indicated within this field will show in the chatbox as seen as above but it is not automated with damage currently. so please manually take into account its armor piercing quality.
+
+
 
 
