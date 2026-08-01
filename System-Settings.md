@@ -76,18 +76,17 @@ You can adjust the overall look of character sheets using this setting:
 > [!NOTE]
 > All Delta Green sheets are designed for use with the **Light application theme** ("Settings > Configure Settings > Core > User Interface > Applications > Light"). The Dark theme is not currently supported.
 
-Program:
+#### Program (default):
 
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-215606.png">
+<img width="950" alt="Program" src="https://github.com/user-attachments/assets/00d40ef3-f69a-45da-b8b4-fd4946a163b2" />
 
-Cowboys:
+#### Cowboys:
 
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-215356.png">
+<img width="950" alt="Cowboys" src="https://github.com/user-attachments/assets/48f54150-a4d1-4d3f-a35f-536d30287ff4" />
 
-Outlaw:
+#### Outlaw:
 
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-215501.png">
-
+<img width="950" alt="Outlaws" src="https://github.com/user-attachments/assets/da754ce0-dd4a-4195-a073-948632246a1a" />
 
 ***
 ### Sort Skills by Column
