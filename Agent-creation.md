@@ -13,9 +13,10 @@ This page explains how to create an `Agent` using the `Agent Creation Wizard`. A
 ***
 ### Drop a Profession item
 
+Choose to roll or assign stats:
+
 <img width="972" alt="Agent_Creation-Wizard_01" src="https://github.com/user-attachments/assets/097e3cd7-0b81-4518-a7b6-d543c6622957" />
 
-Choose to roll or assign stats.
 
 ### Rolling stats
 
