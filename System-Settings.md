@@ -13,7 +13,7 @@ You can find the system settings within Foundry's Game Settings:
 ## Automation Menu
 
 > [!IMPORTANT]
-> Automation Settings are [World Setting](https://foundryvtt.com/article/settings/) that applies to all users and can be changed by Gamemasters and Assistant Gamemasters.
+> Automation Settings are [World Settings](https://foundryvtt.com/article/settings/) that applies to all users and can be changed by Gamemasters and Assistant Gamemasters.
 
 ### Auto-Mark Skill Failure
 When enabled, failed skill rolls are automatically marked. The mark can be reverted directly from the chat message showing the failed roll. The following video demonstrates this behavior:
@@ -26,7 +26,7 @@ https://github.com/user-attachments/assets/a550f7b3-9c47-4cd3-adc1-782eb06a3037
 ## Handler Settings
 
 > [!IMPORTANT]
-> Handler Settings are Character Sheet Style is a [World Setting](https://foundryvtt.com/article/settings/) that applies to all users and can be changed by Gamemasters and Assistant Gamemasters.
+> Handler Settings are [World Settings](https://foundryvtt.com/article/settings/) that applies to all users and can be changed by Gamemasters and Assistant Gamemasters.
 
 ### Show HyperGeometry Settings
 
@@ -92,7 +92,7 @@ You can adjust the overall look of character sheets using this setting:
 ### Sort Skills by Column
 
 > [!IMPORTANT]
-> Sort Skills by Column is a [Client settings](https://foundryvtt.com/article/settings/) that applies only to a single browser on a single device. It can be changed by each player individually.
+> Sort Skills by Column is a [Client setting](https://foundryvtt.com/article/settings/) that applies only to a single browser on a single device. It can be changed by each player individually.
 
 By default, skills are organized alphabetically in rows. Enabling this setting changes the layout to alphabetical columns.
 
@@ -109,7 +109,7 @@ Alphabetical Columns (enabled):
 ### Display Tooltips
 
 > [!IMPORTANT]
-> Display Tooltips is a [Client settings](https://foundryvtt.com/article/settings/) that applies only to a single browser on a single device. It can be changed by each player individually.
+> Display Tooltips is a [Client setting](https://foundryvtt.com/article/settings/) that applies only to a single browser on a single device. It can be changed by each player individually.
 
 This setting controls when tooltips are displayed:
 
