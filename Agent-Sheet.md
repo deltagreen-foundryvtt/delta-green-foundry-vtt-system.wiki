@@ -227,7 +227,8 @@ clicking this button will open up a secondary menu that will pull two options fr
 
 this can be seen as a quicker way to import most popular weapons from the need to know free source compendium built into the system. 
 
-
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-231832.png">
+ 
 ### Weapons
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-181556.png">
