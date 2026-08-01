@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> All Delta Green sheets are designed for use with the Light application theme ("Settings > Configure Settings > Core > User Interface > Applications > Light"). The Dark theme is not currently supported.
+> All Delta Green sheets are designed for use with the **Light application theme** ("Settings > Configure Settings > Core > User Interface > Applications > Light"). The Dark theme is not currently supported.
 
 The Agent sheet is divided into several tabs. 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-221415.png">
