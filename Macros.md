@@ -4,9 +4,6 @@ This page explains the built-in macros in Delta Green. General information on ma
 
 There is currently a built-in item macro that lets you roll a weapon’s attack and damage.
 
-> [!IMPORTANT]
-> The macros search **_the currently selected token_** for the first Item that matches the name passed to the function.
-
 Dragging a weapon from an Actor to the macro bar creates a macro like this, which rolls both attack and damage:
 
 ```javascript
@@ -27,8 +24,14 @@ If you only want to roll to attack, use the following, replacing `Combat Dagger`
 game.deltagreen.rollItemSkillCheckMacro("Combat Dagger");
 ```
 
+> [!IMPORTANT]
+> The macro searches **_the currently selected token_** for the first Item that matches the name passed to the function.
+
 If you only want to roll damage, use the following, replacing `Combat Dagger` with the weapon’s name:
 
 ```javascript
 game.deltagreen.rollItemMacro("Combat Dagger");
 ```
+
+> [!IMPORTANT]
+> The macro searches **_the currently selected token_** for the first Item that matches the name passed to the function.
