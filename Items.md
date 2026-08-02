@@ -41,7 +41,7 @@ A Bond includes the following fields:
 
 ## Effect
 
-to be done
+See [Active Effects](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Active-Effects).
 
 ## Gear
 
