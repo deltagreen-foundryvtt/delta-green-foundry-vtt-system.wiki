@@ -333,3 +333,34 @@ This field is used to define the range of a weapon. it currently has no mechanic
 This field shows whether a weapon is Armor Piercing and how many points of armor it ignores. The Armor Piercing value appears on damage chat cards, but it is not yet applied automatically, so you still need to account for it manually.
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-225720.png">
+
+### Weapon Edit Kill Radius Field: 
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260802-155602.png">
+
+The kill radius is where you place the radius size in meters. currently there is no mechanical impact of this. 
+
+### Weapon Edit Skill Modifier Feild:
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260802-155838.png">
+
+in this field it will either penalise or boon via percentage if you want to alter this it will add or subtract a skill bonus against the skill selected in the skill field.
+
+### Weapon Edit Damage Field
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260802-160648.png">
+
+Edit this field to change the damage die, with the correct die formula for example like in the image, "2d10" or "1d4" etc. 
+
+### Weapon Edit Lethality Percentage Field
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260802-161251.png">
+
+Add to this field a percentage of how lethal your weapon is. and it will show up on the sheet as an option which will trigger the selection box for lethality rolls.
+
+### Weapon Edit Ammo Field
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260802-162425.png">
+
+This field is to store how much ammo you have for the weapon. currently this is purely manual and has no impact on the sheet.
+
