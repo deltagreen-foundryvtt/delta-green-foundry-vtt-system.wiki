@@ -29,8 +29,8 @@ Foundry Virtual Tabletop provides five core change modes, which the Savage World
 
 Foundry processes AEs by priority, where higher numbers apply later and take precedence. AEs are executed from lowest to highest priority (e.g., 10 before 20). If no priority is set, a default based on the application mode is used (e.g., 20 for `Add`).
 
-* `Add` / `Subtract`: Effects stack in order, with higher priorities building on earlier changes.
-* `Override`: Effects fully replace values on the set priority. When multiple overrides target the same attribute key, the highest priority is applied last and determines the final result.
+* `Add` / `Subtract`: Default 20. Effects stack in order, with higher priorities building on earlier changes.
+* `Override`: Default 50. Effects fully replace values on the set priority. When multiple overrides target the same attribute key, the highest priority is applied last and determines the final result.
 
 <img width="917" height="472" alt="Active_Effect_Actor_03" src="https://github.com/user-attachments/assets/3d1ce4ee-6713-43a8-a35d-cbd03e3ff238" />
 
