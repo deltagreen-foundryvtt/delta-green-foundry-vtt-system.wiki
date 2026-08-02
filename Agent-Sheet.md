@@ -42,31 +42,28 @@ This button holds the menu were you can give your statistics their distinguishin
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-223546.png">
  
 ### HP/WP/SAN
+
+The system automates most of the calculations on the sheet such as maximum HP/WP/SAN. 
+
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-223710.png">
 
-The HP Box contains your current and total HP and next to it there is an icon: 
-
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-224831.png">
-
-this indicates if the player has armor or not. Damage is still a manual calculation, so please always check how much damage a player takes for now. If a player has armor equipped it will show with this indicator by how much. for example if a person has a Kevlar vest which is 3 armor, a 3 will appear when equipped indicating to take off 3 points of damage from the total. 
+`HP` shows the Agent's current and total HP, and the number next to the shield icon shows the Agent's armor value. Damage is still calculated manually, so always check how much damage the Agent takes. For example, a Kevlar vest with 3 armor displays a 3, meaning you subtract 3 damage.
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-225338.png">
 
-The WP Box contains your current and total WP Points:
+`WP` shows the Agent's current and total WP Points:
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-225500.png">
 
-The SAN Box contains your current san and your maximum san if impacted or not by the unnatural skill. to roll for SAN click the san lettering to do a d100 test for your san result appearing in the chat:
+`SAN` shows the Agent's current and maximum SAN if impacted or not by the unnatural skill. To roll for SAN click `SAN`:
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-225736.png">
-
-The system automates most of the calculations on the sheet such as maximum HP/WP/SAN. 
 
 ### Luck Roll
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-225856.png">
 
-clicking roll Luck will send to chat a d100 test and if you roll beneath a 50 your luck succeeds. 
+Click `Roll Luck` will send to chat a d100 test and if you roll beneath a 50 your luck succeeds. 
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-230015.png">
 
@@ -90,13 +87,13 @@ it will reset to the new value based on your current stats to do with San and br
 
 ### Adaptions 
 
-In this area you will mark whenever a San loss has occurred that has been specified to be violence or helplessness. 
+In this area, mark any `SAN` loss caused by violence or helplessness.
 
-If all three get clicked you'll see a new message telling you, your character is now adapted to that type of adaption.
+Once all three are marked, the Agnet is now adapted to that type of sanity checks.
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-231154.png">
 
-Please bare in mind this doesn't roll or change your statistics as expected yet. you will have to do that manually.
+Note that this does not yet roll or update your statistics automatically, so you still need to do that manually.
 
 ### Rest Panel
 
@@ -106,11 +103,11 @@ The rest panel is where you will deal with exhaustion, rest and stimulant usage.
 
 ### Trigger Exhaustion
 
-Trigger Exhaustion is for putting on a player their exhaustion penalty when its applicable. clicking Trigger Exhaustion will pop up a separate box asking how much exhaustion they are taking and the mandatory will power loss roll they will have to take from inducing exhaustion.
+Trigger Exhaustion applies the Agent’s exhaustion penalty when needed. Clicking it opens a dialog where you enter the amount of exhaustion and make the required Willpower loss roll.
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-232415.png">
 
-once rolled the penalty will be applied until a full rest has been taken place (more on that later). what also will occur is an active effect will enforce the ehxuation penalty until the criteria has been met to remove it. or you can remove it manually via the effects tab and clicking delete or edit the value if you made a mistake.
+Once rolled, the penalty remains in effect until the Agent takes a full rest. An active effect also enforces the penalty until it is removed, either automatically or manually through the effects tab.
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-232728.png">
 
@@ -134,13 +131,11 @@ clicking rest will clear any exhaustion, roll your 1d6 will power recovery into 
 
 ### Stimulants
 
-Clicking stimulants will bring up another menu asking whether if you will be taking regular stimulants which will suppress exhaustion for 1d6 hours. this will roll in the chat, create an active effect that will manage the time its up (very useful if you use a mod that has a time function) and it will click exhaustion suppressed to bypass the penalty for the duration rolled.
+Clicking **Stimulants** opens a menu where you choose between regular stimulants and hard drugs. Regular stimulants suppress exhaustion for `1d6` hours; hard drugs suppress it for `2d6` hours.
+
+Both options roll in chat, create an active effect to track the duration, and toggle exhaustion suppression for the rolled time.
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-235824.png">
-
-
-
-Clicking hard drugs in that sub menu will do the same thing but suppress exhaustion for 2d6 hours.
 
 ## Skills Tab
 
@@ -294,7 +289,8 @@ you can delete a weapon by clicking the trashcan icon.
 
 
 ## Weapon Edit Panel
- In This panel you'll find all the fields to customise your weapon.
+
+In This panel you'll find all the fields to customise your weapon.
 
 ### Weapon Display Picture
 
@@ -316,28 +312,24 @@ Here is where you can select your weapons expense category:
 
 ### Weapon Equipped Field
 
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-224743.png">
-
 This selection is to indicate if the weapon is on the characters person at any given time. There are currently no mechanical impacts of this choice just a way to inform the player and gm of this choice.
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-224743.png">
 
 ### Weapon Edit Skill Field
 
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-224947.png">
- 
 This field is a drop down menu where you can select which skill or statistic can be used for the weapon, initially it will default to firearms for gun based weapons from the compendium and unarmed combat for melee weapons from the compendium. 
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-224947.png">
 
 ### Weapon Edit Range Field
 
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-225336.png">
-
 This field is used to define the range of a weapon. it currently has no mechanical affect on the system and is purely theatre of the mind.
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-225336.png">
 
 ### Weapon Edit Armor Piercing Field
 
+This field shows whether a weapon is Armor Piercing and how many points of armor it ignores. The Armor Piercing value appears on damage chat cards, but it is not yet applied automatically, so you still need to account for it manually.
+
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-225720.png">
-
-this field will indicate that the weapon has armor piercing as a quality, the number indicated within this field will show in the chatbox as seen as above but it is not automated with damage currently. so please manually take into account its armor piercing quality.
-
-
-
-
