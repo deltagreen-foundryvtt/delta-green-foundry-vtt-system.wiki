@@ -41,6 +41,16 @@ To roll damage, click the `dice icon` next to the weapon's damage/lethality valu
 > [!IMPORTANT]
 > The Delta Green system does not currently let players damage another actor. With [Delta Green Automation](https://foundryvtt.com/packages/delta-green-automation), the Handler can set a target on the agent’s damage chat card and apply the damage to that target.
 
+### Armor
+
+Armor reduces damage from ordinary attacks by its Armor Rating. It also protects against damage from a failed Lethality roll, but not from a successful one.
+
+Since damage is calculated manually, subtract the armor value from the damage.
+
+### Armor Piercing Weapons
+
+An armor piercing weapon reduces the Armor value of a target by 3 or more points. The Armor Piercing value of a weapon appears on damage chat cards, but it is not yet applied automatically, so you still need to account for it manually.
+
 ### Why does the 'Lethality' roll show damage even on a success?
 
 For Lethality, the `d100` roll against the target threshold is resolved like a normal skill test. Regardless of the result, the non-lethal damage value, such as `2d10`, is still shown in parentheses because lethality does not affect some creatures.
