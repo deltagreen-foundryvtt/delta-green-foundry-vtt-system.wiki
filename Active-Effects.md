@@ -43,4 +43,7 @@ AEs can be attached to an item, in which case the effect is applied to any actor
 > [!NOTE]
 > See above for the `Attribute Key`, modification `Type`, and the corresponding `Value` and `Priority`.
 
+> [!IMPORTANT]
+> Currently, items cannot transfer their AEs to NPCs, Unnaturals, and vehicles.
+
 <img width="513" height="592" alt="Active_Effect_Item_01" src="https://github.com/user-attachments/assets/b21a6560-e68a-4e8b-9beb-d2e10c270ab6" />
