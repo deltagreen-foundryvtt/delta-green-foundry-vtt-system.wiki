@@ -47,9 +47,13 @@ Armor reduces damage from ordinary attacks by its Armor Rating. It also protects
 
 Since damage is calculated manually, subtract the armor value from the damage.
 
+### Cover
+
+Cover isn’t shown on Actor sheets or in chat cards. Subtract the cover’s Armor rating manually from the damage. Against a Lethality attack, the Lethality roll automatically fails, but the attack still deals the sum of the dice as damage.
+
 ### Armor Piercing Weapons
 
-An armor piercing weapon reduces the Armor value of a target by 3 or more points. The Armor Piercing value of a weapon appears on damage chat cards, but it is not yet applied automatically, so you still need to account for it manually.
+An armor piercing weapon reduces the Armor value of a target by 3 or more. The Armor Piercing value of a weapon appears on damage chat cards, but it is not yet applied automatically, so you still need to account for it manually.
 
 ### Why does the 'Lethality' roll show damage even on a success?
 
