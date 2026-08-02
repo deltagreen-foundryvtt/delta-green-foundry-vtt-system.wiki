@@ -1,19 +1,34 @@
-to be done
+This page explains the built-in macros in Delta Green. General information on macros in Foundry VTT can be found in [Macro Commands](https://foundryvtt.com/article/macros/).
 
-## Item Macros
+## Weapon Macros
 
-Currently there are two built-in item macros, that allow rolling the associated skill check or damage roll for a weapon. Dragging a weapon (try clicking on 'Armor Piercing' to avoid rolling) onto the macro bar results in a macro like this that will roll damage:
+There is currently a built-in item macro that lets you roll a weapon’s attack and damage.
+
+> [!IMPORTANT]
+> The macros search **_the currently selected token_** for the first Item that matches the name passed to the function.
+
+Dragging a weapon from an Actor to the macro bar creates a macro like this, which rolls both attack and damage:
 
 ```javascript
-game.deltagreen.rollItemMacro("Combat Dagger");
+game.deltagreen.rollSkillTestAndDamageForOwnedItem("Actor.UUID.Item.UUID", true);
 ```
 
-![Armor Calculation](./images/item_damage_macro.webp)
+<img width="653" height="460" alt="Macro_Weapon_01" src="https://github.com/user-attachments/assets/023342c6-119d-4d4b-a10e-58cd39d14a00" />
 
-You can get a macro that rolls the appropriate skill check instead however with this command:
+If you do not want damage to roll automatically on a successful attack, change the last argument from `true` to `false`:
+
+```javascript
+game.deltagreen.rollSkillTestAndDamageForOwnedItem("Actor.UUID.Item.UUID", false);
+```
+
+If you only want to roll to attack, use the following, replacing `Combat Dagger` with the weapon’s name:
 
 ```javascript
 game.deltagreen.rollItemSkillCheckMacro("Combat Dagger");
 ```
 
-**Note:** Both of these macros search **_the currently selected token_** for the first instance of an Item matching the indicated name passed to the function.
+If you only want to roll damage, use the following, replacing `Combat Dagger` with the weapon’s name:
+
+```javascript
+game.deltagreen.rollItemMacro("Combat Dagger");
+```
