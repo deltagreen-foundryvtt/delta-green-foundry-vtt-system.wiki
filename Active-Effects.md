@@ -1,6 +1,6 @@
 [Active Effects (AEs)](https://foundryvtt.com/article/active-effects/) provide a mechanism for modifying **Agents** and **Items**, either on a temporary or permanent basis.
 
-An Active Effect can be applied directly to an actor, where it may have a limited duration (e.g., stimulants that suppress exhaustion) or function as a permanent modifier (such as a house rule that grants additional HP). Alternatively, an Active Effect can be attached to an item, in which case the effect is applied to any actor carrying or using that item.
+An Active Effect can be applied directly to an actor, where it may have a limited duration (e.g., stimulants that suppress exhaustion) or function as a permanent modifier (such as a house rule that grants additional HP). Alternatively, an Active Effect can be attached to an item, in which case the effect is applied to any actor while the item is equipped.
 
 > [!IMPORTANT]
 > Active Effects are not currently supported for NPCs, Unnaturals, and vehicles.
@@ -38,4 +38,9 @@ Foundry processes AEs by priority, where higher numbers apply later and take pre
 
 ## Active Effects on Items
 
-to be done
+AEs can be attached to an item, in which case the effect is applied to any actor while the item is equipped.
+
+> [!NOTE]
+> See above for the `Attribute Key`, modification `Type`, and the corresponding `Value` and `Priority`.
+
+<img width="513" height="592" alt="Active_Effect_Item_01" src="https://github.com/user-attachments/assets/b21a6560-e68a-4e8b-9beb-d2e10c270ab6" />
