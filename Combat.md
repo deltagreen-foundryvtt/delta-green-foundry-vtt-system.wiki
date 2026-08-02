@@ -24,7 +24,7 @@ To make an attack, click the `dice icon` next to the weapon your character is us
 <img width="897" height="209" alt="Combat_Attack_01" src="https://github.com/user-attachments/assets/b1d98fbb-aceb-48be-a57d-cd86b64b5340" />
 
 Alternatively, you can attack in either of these ways:
-* Drag the weapon to the Macro Hotbar, then click it to attack.
+* Drag the weapon to the Macro Hotbar, then click it to attack (see [Weapon Macros]()).
 * Install the module [Token Action HUD Delta Green](https://foundryvtt.com/packages/token-action-hud-dg) and click the weapon in the Token Action HUD.
 
 > [!IMPORTANT]
