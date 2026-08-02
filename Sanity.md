@@ -1,4 +1,4 @@
-to be done
+This page explains how Sanity is handled in Delta Green.
 
 > [!NOTE]
 > Sanity will be completely revised and automated as part of an upcoming system update.
