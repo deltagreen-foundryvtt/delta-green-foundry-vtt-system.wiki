@@ -5,6 +5,10 @@ to be done
 
 ## Sanity Rolls
 
+`SAN` shows the Agent's current and maximum SAN if impacted or not by the unnatural skill. To roll for SAN click `SAN`:
+
+<img width="968" height="713" alt="Sanity_01" src="https://github.com/user-attachments/assets/308c6ce6-9a90-474f-9b06-187f5d660115" />
+
 ***
 
 ## Sanity Losses
