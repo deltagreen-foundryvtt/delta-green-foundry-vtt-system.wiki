@@ -1,18 +1,38 @@
-Active Effects (or AE for short) allow you to modify an **Agent** or an **Item** on a temporary or permanent basis.
+[Active Effects (AEs)](https://foundryvtt.com/article/active-effects/) provide a mechanism for modifying **Agents** and **Items**, either on a temporary or permanent basis.
+
+An Active Effect can be applied directly to an actor, where it may have a limited duration (e.g., stimulants that suppress exhaustion) or function as a permanent modifier (such as a house rule that grants additional HP). Alternatively, an Active Effect can be attached to an item, in which case the effect is applied to any actor carrying or using that item.
 
 > [!IMPORTANT]
-> Active Effects for NPCs, Unnaturals, and vehicles are not currently supported by the system.
-
-***
-## How to use Active Effects
-
-to be done
+> Active Effects are not currently supported for NPCs, Unnaturals, and vehicles.
 
 ***
 
 ## Active Effects on Actors
 
-to be done
+To add an AE to an Actor, navigate to the `Effects` tab and click `+ Add Active Effect`. Open the `Changes` tab, click `+` and select the desired `Attribute Key`, the `Type` of modification and enter the corresponding `Value`.
+
+### Attribute Keys
+
+<img width="917" height="716" alt="Active_Effect_Actor_01" src="https://github.com/user-attachments/assets/e73f0f14-5e58-4daf-9e78-0f91b9cebc92" />
+
+### Change Modes & Value
+
+Foundry Virtual Tabletop provides five core change modes, which the Savage Worlds system does not change, but an explanation is still provided here for your convenience.
+
+1. `Add`: Add a number.
+2. `Subtract`: Subtract a number.
+3. `Override`: Completely replaces the value.
+
+<img width="917" height="408" alt="Active_Effect_Actor_02" src="https://github.com/user-attachments/assets/7b250ac0-1b82-4e8c-a00e-5d596fd08ffb" />
+
+### Priority
+
+Foundry processes AEs by priority, where higher numbers apply later and take precedence. AEs are executed from lowest to highest priority (e.g., 10 before 20). If no priority is set, a default based on the application mode is used (e.g., 20 for `Add`).
+
+* `Add` / `Subtract`: Effects stack in order, with higher priorities building on earlier changes.
+* `Override`: Effects fully replace values on the set priority. When multiple overrides target the same attribute key, the highest priority is applied last and determines the final result.
+
+<img width="917" height="472" alt="Active_Effect_Actor_03" src="https://github.com/user-attachments/assets/3d1ce4ee-6713-43a8-a35d-cbd03e3ff238" />
 
 ***
 
