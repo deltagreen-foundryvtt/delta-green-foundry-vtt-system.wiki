@@ -64,9 +64,15 @@ Profession items are required for the [Agent Creation Wizard](https://github.com
 
 to be done
 
+> [!NOTE]
+> The handling of rituals will be completely revised as part of an upcoming system update.
+
 ## Tome
 
 to be done
+
+> [!NOTE]
+> The handling of tomes will be completely revised as part of an upcoming system update.
 
 ## Weapon
 
