@@ -35,7 +35,7 @@ Armor covers all items with an **Armor Rating**, such as protective armor and he
 - **Equipped**: Indicates whether the armor is equipped. Equipped items apply their Active Effects to the actor. See [Active Effects](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Active-Effects).
 - **Armor Rating**: The item's Armor Rating.
 - **Description**: A description of the armor.
-- **Effects**: Active Effects can be attached to an item. When the item is equipped, these effects apply to the actor. See [Active Effects](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Active-Effects).
+- **Effects**: Active Effects can be attached to an item. Equipped items apply their Active Effects to the actor. See [Active Effects](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Active-Effects).
 
 ## Bond
 
@@ -58,7 +58,7 @@ Gear covers all types of equipment other than Armor and Weapons.
 - **Expense**: Select one of the following: `N/A or None`, `Incidental`, `Standard`, `Unusual`, `Major`, or `Extreme`.
 - **Equipped**: Indicates whether the item is equipped. Equipped items apply their Active Effects to the actor. See [Active Effects](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Active-Effects).
 - **Description**: A description of the item.
-- **Effects**: Active Effects can be attached to an item. When the item is equipped, these effects apply to the actor. See [Active Effects](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Active-Effects).
+- **Effects**: Active Effects can be attached to an item. Equipped items apply their Active Effects to the actor. See [Active Effects](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Active-Effects).
 
 ## Motivation
 
@@ -70,7 +70,7 @@ Motivation items are used to track an Agent's motivations and disorders.
 - **Acute Episode**: Check if the Agent is having an acute episode.
 - **Disorder has been "Cured"**: Check if the disorder has been cured.
 - **Description/Notes**: Details about the Motivation or disorder.
-- **Effects**: Active Effects attached to the item. They apply to the actor when the item is equipped (see [Active Effects](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Active-Effects)).
+- **Effects**: Active Effects attached to the Motivation or disorder. See [Active Effects](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Active-Effects).
 
 ## Profession
 
@@ -112,4 +112,4 @@ Weapons cover all items that can be used to attack.
 - **Damage**: The damage die, entered as a dice formula (e.g., `2d10` or `1d4+2`). If a weapon has both damage and lethality, the system asks whether to roll damage or lethality.
 - **Ammo**: The amount of ammunition available. Has no mechanical effect.
 - **Description**: A description of the weapon.
-- **Effects**: Active Effects can be attached to an item. When the item is equipped, these effects apply to the actor. See [Active Effects](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Active-Effects).
+- **Effects**: Active Effects can be attached to an item. Equipped items apply their Active Effects to the actor. See [Active Effects](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Active-Effects).
