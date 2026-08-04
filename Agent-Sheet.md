@@ -364,3 +364,15 @@ Add to this field a percentage of how lethal your weapon is. and it will show up
 
 This field is to store how much ammo you have for the weapon. currently this is purely manual and has no impact on the sheet.
 
+### Weapon Edit Description Field
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260804-222449.png">
+
+This is where you add the description of the weapon in question, scroll over the top right hand corner to get the edit button.
+
+### Weapon Edit Active Effects Field
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260804-222907.png">
+
+this is where you can view your active effects on your weapon or add/remove any outstanding. to understand active effects please see [Active Effects](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Active-Effects) 
+
