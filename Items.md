@@ -28,16 +28,23 @@ Action items are currently not used by the system.
 
 ## Armor
 
-to be done
+Armor covers all items with an **Armor Rating**, such as protective armor and helmets.
+
+- **Name**: The item's name.
+- **Expense**: Select one of the following: `N/A or None`, `Incidental`, `Standard`, `Unusual`, `Major`, or `Extreme`.
+- **Equipped**: Indicates whether the armor is equipped. Equipped items apply their Active Effects to the actor. See [Active Effects](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Active-Effects).
+- **Armor Rating**: The item's Armor Rating.
+- **Description**: A description of the armor.
+- **Effects**: Active Effects can be attached to an item. When the item is equipped, these effects apply to the actor. See [Active Effects](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Active-Effects).
 
 ## Bond
 
 A Bond includes the following fields:
 
-- **Name:** The name of the Bond. 
-- **Score:** The score of the Bond. A higher score represents a stronger relationship between the agent and the bond.
-- **Relationship:** The Agent's relationship with the Bond.  
-- **Description/Developments:** Details about the Bond.  
+- **Name**: The name of the Bond. 
+- **Score**: The score of the Bond. A higher score represents a stronger relationship between the agent and the bond.
+- **Relationship**: The Agent's relationship with the Bond.  
+- **Description/Developments**: Details about the Bond.  
 
 ## Effect
 
@@ -45,20 +52,34 @@ See [Active Effects](https://github.com/deltagreen-foundryvtt/delta-green-foundr
 
 ## Gear
 
-to be done
+Gear covers all types of equipment other than Armor and Weapons.
+
+- **Name**: The item's name.
+- **Expense**: Select one of the following: `N/A or None`, `Incidental`, `Standard`, `Unusual`, `Major`, or `Extreme`.
+- **Equipped**: Indicates whether the item is equipped. Equipped items apply their Active Effects to the actor. See [Active Effects](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Active-Effects).
+- **Description**: A description of the item.
+- **Effects**: Active Effects can be attached to an item. When the item is equipped, these effects apply to the actor. See [Active Effects](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Active-Effects).
 
 ## Motivation
 
-to be done
+Motivation items are used to track an Agent's motivations and disorders.
+
+- **Motivation**: The name of the Motivation.
+- **Is Disorder**: Check when an Agent's SAN reaches the Breaking Point. The Motivation then becomes a new mental disorder. When checked, the fields `Disorder`, `Acute Episode`, and `Disorder has been "Cured"` appear on the item.
+- **Disorder**: The name of the disorder.
+- **Acute Episode**: Check if the Agent is having an acute episode.
+- **Disorder has been "Cured"**: Check if the disorder has been cured.
+- **Description/Notes**: Details about the Motivation or disorder.
+- **Effects**: Active Effects attached to the item. They apply to the actor when the item is equipped (see [Active Effects](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Active-Effects)).
 
 ## Profession
 
 Profession items are required for the [Agent Creation Wizard](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Agent-creation). A Profession includes the following fields:
 
-- **Profession Name:** The name of the profession.  
-- **Bonds:** The number of bond slots granted (1–5).  
-- **Description:** Details about the profession; compendium entries should reference the Agent’s Handbook (for example, “See page 21 of the Agent’s Handbook.”).  
-- **Skills:** The profession’s fixed skills and selectable skill options.
+- **Profession Name**: The name of the profession.  
+- **Bonds**: The number of bond slots granted (1–5).  
+- **Description**: Details about the profession; compendium entries should reference the Agent’s Handbook (for example, “See page 21 of the Agent’s Handbook.”).  
+- **Skills**: The profession’s fixed skills and selectable skill options.
 
 ## Ritual
 
@@ -76,4 +97,19 @@ to be done
 
 ## Weapon
 
-to be done
+Weapons cover all items that can be used to attack.
+
+- **Name**: The weapon's name.
+- **Expense**: Select one of the following: `N/A or None`, `Incidental`, `Standard`, `Unusual`, `Major`, or `Extreme`.
+- **Equipped**: Indicates whether the weapon is equipped. Equipped items apply their Active Effects to the actor. See [Active Effects](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Active-Effects).
+- **Skill**: A drop-down menu for selecting the skill or statistic used with the weapon (e.g., `Firearms` or `Unarmed Combat`).
+- **Armor Piercing**: The number of armor points the weapon ignores. This value appears on damage chat cards but is not applied automatically.
+- **Skill Modifier**: A percentage bonus or penalty applied to the selected skill (e.g., `20` or `-20`).
+- **Lethality %**: The weapon's lethality percentage.
+- **Is Lethal**: Enable if the weapon is lethal. The weapon then checks for Lethality instead of rolling damage.
+- **Range**: The weapon's range. Has no mechanical effect.
+- **Kill Radius**: The kill radius in meters. Has no mechanical effect.
+- **Damage**: The damage die, entered as a dice formula (e.g., `2d10` or `1d4+2`).
+- **Ammo**: The amount of ammunition available. Has no mechanical effect.
+- **Description**: A description of the weapon.
+- **Effects**: Active Effects can be attached to an item. When the item is equipped, these effects apply to the actor. See [Active Effects](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Active-Effects).
