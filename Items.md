@@ -105,11 +105,11 @@ Weapons cover all items that can be used to attack.
 - **Skill**: A drop-down menu for selecting the skill or statistic used with the weapon (e.g., `Firearms` or `Unarmed Combat`).
 - **Armor Piercing**: The number of armor points the weapon ignores. This value appears on damage chat cards but is not applied automatically.
 - **Skill Modifier**: A percentage bonus or penalty applied to the selected skill (e.g., `20` or `-20`).
-- **Lethality %**: The weapon's lethality percentage.
+- **Lethality %**: The weapon's lethality percentage. If a weapon has both damage and lethality, the system asks whether to roll damage or lethality.
 - **Is Lethal**: Enable if the weapon is lethal. The weapon then checks for Lethality instead of rolling damage.
 - **Range**: The weapon's range. Has no mechanical effect.
 - **Kill Radius**: The kill radius in meters. Has no mechanical effect.
-- **Damage**: The damage die, entered as a dice formula (e.g., `2d10` or `1d4+2`).
+- **Damage**: The damage die, entered as a dice formula (e.g., `2d10` or `1d4+2`). If a weapon has both damage and lethality, the system asks whether to roll damage or lethality.
 - **Ammo**: The amount of ammunition available. Has no mechanical effect.
 - **Description**: A description of the weapon.
 - **Effects**: Active Effects can be attached to an item. When the item is equipped, these effects apply to the actor. See [Active Effects](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Active-Effects).
