@@ -259,15 +259,9 @@ Clicking this button will add a blank weapon like so :
 
 ### Editing / Deleting Weapons
 
-Click the `edit` icon to modify a Weapon, or the trashcan to delete it from the Actor's sheet.
+Click the `edit` icon to customise the weapon's properties, or the trashcan to delete it from the Actor's sheet. For more information about the available options, see [Weapons](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#weapon).
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-195319.png">
-
-## Weapon Edit Panel
-
-Edit and customise your weapon's properties here. For more information, see [Weapons](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#weapon).
-
-<img width="390" alt="Weapon_01" src="https://github.com/user-attachments/assets/0a2fd6e9-32ff-4238-b59b-c3f19a280879" />
 
 ## Armor
 
@@ -297,7 +291,7 @@ the + Add button will add a new blank piece of armor
 
 ### Armor Edit Panel
 
-Customise your armor here. For more information about the available options, see [Armor](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#armor).
+Click the `edit` icon to modify an Armor. For more information about the available options, see [Armor](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#armor).
 
 <img width="390" height="443" alt="Armor_01" src="https://github.com/user-attachments/assets/b5b4aa90-15cf-42dd-9b21-33b92f70f821" />
 
