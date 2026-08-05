@@ -33,7 +33,7 @@ Armor covers all items with an **Armor Rating**, such as protective armor and he
 - **Name**: The item's name.
 - **Expense**: Select one of the following: `N/A or None`, `Incidental`, `Standard`, `Unusual`, `Major`, or `Extreme`.
 - **Equipped**: Indicates whether the armor is equipped. Equipped items apply their Active Effects to the actor. See [Active Effects](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Active-Effects).
-- **Armor Rating**: The item's Armor Rating.
+- **Armor Rating**: The item's Armor Rating. Has no mechanical effect.
 - **Description**: A description of the armor.
 - **Effects**: Active Effects can be attached to an item. Equipped items apply their Active Effects to the actor. See [Active Effects](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Active-Effects).
 
