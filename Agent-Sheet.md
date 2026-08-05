@@ -61,8 +61,6 @@ The system automates most of the calculations on the sheet such as maximum HP/WP
 
 ### Luck Roll
 
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-225856.png">
-
 Click `Roll Luck` will send to chat a d100 test and if you roll beneath a 50 your luck succeeds. 
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-230015.png">
@@ -137,7 +135,9 @@ Both options roll in chat, create an active effect to track the duration, and to
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-235824.png">
 
-## Skills Tab
+***
+
+## Skills
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-000958.png">
 
@@ -193,10 +193,9 @@ If you have penalties such as exhaustion it will display the skills as red and y
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-010355.png">
 
-
 ***
 
-## Combat Tab
+## Combat
 
 The combat tab contains active weapons, armor and any injuries outstanding. The procedure for rolling weapons is to roll the relevant skill first, then roll the damage value if it succeeds. 
 
@@ -287,107 +286,23 @@ If you click the edit icon it will open up the edit menu with fields you can fil
 
 you can delete a weapon by clicking the trashcan icon.
 
-
 ## Weapon Edit Panel
 
-In This panel you'll find all the fields to customise your weapon.
+Edit and customise your weapon's properties here. For more information, see [Weapons](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#weapon).
 
-### Weapon Display Picture
-
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-195525.png">
-
-By Clicking this icon you can change your weapon image and upload your own image if you so wish.
-
-### Weapon Name Edit Field
-
-This is where you can name your weapons.
-
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-224506.png">
-
-### Expense Weapon Edit Field
-
-Here is where you can select your weapons expense category:
-
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-224635.png">
-
-### Weapon Equipped Field
-
-This selection is to indicate if the weapon is on the characters person at any given time. There are currently no mechanical impacts of this choice just a way to inform the player and gm of this choice.
-
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-224743.png">
-
-### Weapon Edit Skill Field
-
-This field is a drop down menu where you can select which skill or statistic can be used for the weapon, initially it will default to firearms for gun based weapons from the compendium and unarmed combat for melee weapons from the compendium. 
-
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-224947.png">
-
-### Weapon Edit Range Field
-
-This field is used to define the range of a weapon. it currently has no mechanical affect on the system and is purely theatre of the mind.
-
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-225336.png">
-
-### Weapon Edit Armor Piercing Field
-
-This field shows whether a weapon is Armor Piercing and how many points of armor it ignores. The Armor Piercing value appears on damage chat cards, but it is not yet applied automatically, so you still need to account for it manually.
-
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-225720.png">
-
-### Weapon Edit Kill Radius Field: 
-
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260802-155602.png">
-
-The kill radius is where you place the radius size in meters. currently there is no mechanical impact of this. 
-
-### Weapon Edit Skill Modifier Feild:
-
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260802-155838.png">
-
-in this field it will either penalise or boon via percentage if you want to alter this it will add or subtract a skill bonus against the skill selected in the skill field.
-
-### Weapon Edit Damage Field
-
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260802-160648.png">
-
-Edit this field to change the damage die, with the correct die formula for example like in the image, "2d10" or "1d4" etc. 
-
-### Weapon Edit Lethality Percentage Field
-
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260802-161251.png">
-
-Add to this field a percentage of how lethal your weapon is. and it will show up on the sheet as an option which will trigger the selection box for lethality rolls.
-
-### Weapon Edit Ammo Field
-
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260802-162425.png">
-
-This field is to store how much ammo you have for the weapon. currently this is purely manual and has no impact on the sheet.
-
-### Weapon Edit Description Field
-
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260804-222449.png">
-
-This is where you add the description of the weapon in question, scroll over the top right hand corner to get the edit button.
-
-### Weapon Edit Active Effects Field
-
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260804-222907.png">
-
-this is where you can view your active effects on your weapon or add/remove any outstanding. to understand active effects please see [Active Effects](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Active-Effects) 
-
+<img width="390" alt="Weapon_01" src="https://github.com/user-attachments/assets/0a2fd6e9-32ff-4238-b59b-c3f19a280879" />
 
 ## Armor
 
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260804-234141.png">
+This area displays your armor's name, armor rating, and equipped status. Equipped armor is indicated on chat cards.
 
-In This area of the sheet, it will display armor, the name, armor rating, and if the armor is equipped. if the armor is equipped it will show as such in chat cards.
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260804-234141.png">
 
 ### Armor Sort Button
 
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260804-234357.png">
+Select this button to switch between alphabetical and manual sorting. Manual sorting lets you drag items into any order.
 
-Select this button to sort between alphabetical and manual sorting. Manual sorting means you can drag any item in the order you prefer.
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260804-234357.png">
 
 ### Armor Search Icon
 
@@ -405,81 +320,79 @@ the + Add button will add a new blank piece of armor
 
 ### Armor Edit Panel
 
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260804-235046.png">
+Customise your armor here. For more information about the available options, see [Armor](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#armor).
 
-In This area this is where you can customise your armor, firstly with its display picture, then the name, what expense it has, if its equipped or not, its armor rating. the description. and if it has active effects on it. see [Active Effects](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Active-Effects)
+<img width="390" height="443" alt="Armor_01" src="https://github.com/user-attachments/assets/b5b4aa90-15cf-42dd-9b21-33b92f70f821" />
 
 ## Injuries
 
+Record and describe your injuries here. Has no mechanical effect.
+
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260804-235424.png">
 
-in this area of the sheet you can find where you place your injuries and describe your wounds. currently no mechanical implications. just descriptive.
+
+***
 
 ## Equipment
 
+This tab stores all of an Agent's equipment. It is divided into three sections for the Handler: **Other Gear**, **Tomes**, and **Rituals**. Depending on the [Show HyperGeometry Settings](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/System-Settings#show-hypergeometry-settings), players may only see the Other Gear section.
+
+Each section displays the item's name and its equipped status. You can:
+- **Sort** items alphabetically or manually (via drag-and-drop).
+- **Add** a new blank item.
+
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260804-235751.png">
 
-This tab of the agent sheet is for all of the equipment an agent will have stored. its divided into three sections for the gm and depending on your settings will display just the other gear if the handler settings are limiting to see the rituals and tomes. 
+### Other Gear Edit Panel
 
-Each section works very similarly. 
-
-each has a sort button from alphabetical to manual sorting. (i.e drag sorting).  you have their name. if something is equipped in other gear or not. and add which will add a blank item. 
-
-### New Gear Edit Panel
+This panel lets you edit:
+- The display image (click to change).
+- The name, expense, and equipped status.
+- The description and Active Effects (see [Active Effects](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Active-Effects)).
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260805-001702.png">
 
-The Other Gear Add  edit button gives you the option to change your display picture, edit the name field., expense field if its equipped and the description aswell as active effects. see [Active Effects](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Active-Effects).
+### Tome Edit Panel
 
-### New Tome Edit Panel
+This panel lets you edit:
+- **Name**: Defaults to `???` for new Tomes to indicate an unknown title. The Handler can reveal it via the blind icon next to the name.
+- **Language**: The language the Tome is written in.
+- **Study Time**: How long it takes to study the Tome.
+- **Image**: Click to change the display picture.
+- **Description**: Hover over the top-right corner to edit.
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260805-003112.png">
 
-The Tome Edit button contains the name which has a hidden quality to it via its icon, when creating a new tome it will default to ??? to indicated unknown. and the gm can reveal via the name blind icon. 
+### Tome Edit Panel (Handler-Only)
 
-The language field contains what the language would be on the time. 
-
-The study time field contains the duration of how long it will take to study.
-
-Click on the image to change the display picture if necessary.
-
-The description area you can change via hovering over the top right corner and changing its description
-
-### Equipment Tome Edit Handler Only Area
+Visible only to the Handler, this section includes:
+- Unnatural and Occult skill increases.
+- Sanity damage on a successful and a failed result.
+- Handler notes.
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260805-003449.png">
 
-The handler only area contains an area only visible by the handler, it has fields for the unnatural skill increase, the occult skill increase. and the sanity damage taken from a success result and a failure result. as well as an area for handler notes which only will be visible for the handler.
+### Ritual Edit Panel
 
-### Equipment Ritual Edit Panel
+This panel lets you edit:
+- **Name**: Defaults to `???` (hidden). Click the eye icon to reveal or conceal it.
+- **Image**: Click to change the display picture.
+- **Study Time**: How long it takes to study the Ritual.
+- **Activation Time**: How long it takes to activate the Ritual.
+- **Activation Cost**: What it costs to activate the Ritual.
+- **Description**: Hover over the top-right corner to edit.
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260805-004108.png">
 
-The Rituals will default to being hidden with ??? unless the button next to the name is clicked to reveal or conceal the name. click the eye icon to change this status. 
+### Ritual Edit Panel (Handler-Only)
 
-Click on the display picture to change the look of the ritual. 
-
-The name field is for the name of the ritual. 
-
-Study time: is how long it takes to study
-
-Activation time: is how long it takes to activate the ritual
-
-Activation costs: is what it costs to activate the ritual. 
-
-The description area needs to be hovered on in the top right hand corner to edit the description. 
-
-### Equipment Ritual Edit Panel Handler Only Section
+Visible only to the Handler, this section includes:
+- The Unnatural skill increase.
+- Sanity damage to learn the Ritual (on success and failure).
+- Sanity damage to activate the Ritual (on success and failure).
+- Handler notes (hover over the top-right corner to edit).
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260805-004410.png">
-
-The handler only section of the ritual edit panel contains how much unnatural skill will increase. 
-
-The cost to learn via San damage for succeeding and failure. 
-
-The cost in San damage for activation for succeeding and failure. 
-
-The handler notes which are only visible to the handler, you can edit this by hovering over the box and clicking the top right hand corner.
 
 ***
 
