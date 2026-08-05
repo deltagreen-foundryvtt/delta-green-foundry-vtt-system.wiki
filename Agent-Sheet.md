@@ -479,4 +479,28 @@ The cost to learn via San damage for succeeding and failure.
 
 The cost in San damage for activation for succeeding and failure. 
 
-The handler notes which are only visible to the handler, you can edit this by hovering over the box and clicking the top right hand corner. 
+The handler notes which are only visible to the handler, you can edit this by hovering over the box and clicking the top right hand corner.
+
+***
+
+## Psychological
+
+The Psychological tab displays the Agent's [Bonds](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#bond) as well as [Motivations and Disorders](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#motivation). These currently have no mechanical effect.
+
+<img width="730" alt="Agent_Psychological" src="https://github.com/user-attachments/assets/2c8de229-ed63-42dd-87d2-11c92bdc311e" />
+
+***
+
+## Personal
+
+The Personal tab displays personal information about the Agent. It has no mechanical effect.
+
+<img width="730" alt="Agent_Personal" src="https://github.com/user-attachments/assets/7fc962ce-9f4a-4666-ac79-224a3ebfc807" />
+
+***
+
+## Effects
+
+The Effects tab displays all Active Effects that influence the Agent, either temporarily or permanently. For more information, see [Active Effects](https://foundryvtt.com/article/active-effects/).
+
+<img width="730" alt="Agent_Effects" src="https://github.com/user-attachments/assets/d528634e-d7a5-4a23-a23f-b5f1aa03bf2a" />
