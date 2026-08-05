@@ -335,64 +335,15 @@ Record and describe your injuries here. Has no mechanical effect.
 
 ## Equipment
 
-This tab stores all of an Agent's equipment. It is divided into three sections for the Handler: **Other Gear**, **Tomes**, and **Rituals**. Depending on the [Show HyperGeometry Settings](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/System-Settings#show-hypergeometry-settings), players may only see the Other Gear section.
+This tab stores all of an Agent's equipment. For the Handler, it is divided into three sections: **Other Gear**, **Tomes**, and **Rituals**. Depending on the [Show HyperGeometry Settings](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/System-Settings#show-hypergeometry-settings), players may only see Other Gear.
 
-Each section displays the item's name and its equipped status. You can:
-- **Sort** items alphabetically or manually (via drag-and-drop).
+Each section shows the item's name and equipped status. You can:
+- **Sort** items alphabetically or manually (drag-and-drop).
 - **Add** a new blank item.
 
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260804-235751.png">
+For details on each item type, see [Gear](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#gear), [Tomes](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#tome), and [Rituals](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#ritual).
 
-### Other Gear Edit Panel
-
-This panel lets you edit:
-- The display image (click to change).
-- The name, expense, and equipped status.
-- The description and Active Effects (see [Active Effects](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Active-Effects)).
-
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260805-001702.png">
-
-### Tome Edit Panel
-
-This panel lets you edit:
-- **Name**: Defaults to `???` for new Tomes to indicate an unknown title. The Handler can reveal it via the blind icon next to the name.
-- **Language**: The language the Tome is written in.
-- **Study Time**: How long it takes to study the Tome.
-- **Image**: Click to change the display picture.
-- **Description**: Hover over the top-right corner to edit.
-
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260805-003112.png">
-
-### Tome Edit Panel (Handler-Only)
-
-Visible only to the Handler, this section includes:
-- Unnatural and Occult skill increases.
-- Sanity damage on a successful and a failed result.
-- Handler notes.
-
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260805-003449.png">
-
-### Ritual Edit Panel
-
-This panel lets you edit:
-- **Name**: Defaults to `???` (hidden). Click the eye icon to reveal or conceal it.
-- **Image**: Click to change the display picture.
-- **Study Time**: How long it takes to study the Ritual.
-- **Activation Time**: How long it takes to activate the Ritual.
-- **Activation Cost**: What it costs to activate the Ritual.
-- **Description**: Hover over the top-right corner to edit.
-
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260805-004108.png">
-
-### Ritual Edit Panel (Handler-Only)
-
-Visible only to the Handler, this section includes:
-- The Unnatural skill increase.
-- Sanity damage to learn the Ritual (on success and failure).
-- Sanity damage to activate the Ritual (on success and failure).
-- Handler notes (hover over the top-right corner to edit).
-
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260805-004410.png">
+<img width="731" alt="Agent_Equipment" src="https://github.com/user-attachments/assets/d7b79f32-07dd-476c-a715-fc13045fbf84" />
 
 ***
 
