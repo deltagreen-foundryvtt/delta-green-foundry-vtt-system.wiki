@@ -106,6 +106,9 @@ Rituals cover all hypergeometric Rituals.
 - **Activation Cost**: WP or POW the Actor must spend to activate the Ritual. No mechanical effect.
 - **Description**: A description of the Ritual.
 
+<img width="776" alt="Ritual_01" src="https://github.com/user-attachments/assets/27c764ee-c12d-42b3-aaa5-f2e44ef1260a" />
+
+
 #### Ritual Handler-Only Panel
 - **Unnatural Skill Increase**: Percentage the Unnatural skill increases when studying the Ritual (e.g. 3).
 - **Learn SAN Damage**: Sanity damage the Agent takes when learning the Ritual (left: success, right: failure).
@@ -129,6 +132,8 @@ Tomes cover all books containing Rituals.
 - **Occult Skill Increase**: Percentage the Occult skill increases when studying the Tome (e.g. 5).
 - **Study Sanity Damage**: Sanity damage the Agent takes when studying the Tome (left: success, right: failure).
 - **Handler Notes**: Notes for the Handler.
+
+<img width="777" alt="Tome_01" src="https://github.com/user-attachments/assets/759952c8-2541-4b4d-afa5-a5ccff35d8ec" />
 
 ## Weapon
 
