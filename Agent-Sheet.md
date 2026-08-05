@@ -217,7 +217,7 @@ any items with a listed damage dice will be automatically sorted into the weapon
 
 ### Weapon Name
 
-Displays the weapon's name and type icon. Click the dice-roll button next to it to roll for attack against the linked skill or statistic (see [Weapons](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#weapon)). Example: a Medium Pistol rolls against Firearms.
+Displays the weapon's name and type icon. Click the dice-roll button next to it to roll for attack against the linked skill or statistic (see [Weapons](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#weapon)). Example: a Medium Pistol uses Firearms.
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-182139.png">
 
