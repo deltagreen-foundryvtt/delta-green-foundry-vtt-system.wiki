@@ -162,17 +162,14 @@ Clicking this button will enable the custom typed skills for you to edit them ac
 
 ### Apply Skill Improvements
 
-If any of the third column boxes are selected with the tickbox. depending on the settings you have set in your skill improvements settings. clicking apply skill improvements will apply the value set in that settings menu towards the skills selected. 
+Clicking `Apply Skill Improvements` improves all ticked skills by the [Default Skill Improvement Roll](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/System-Settings#default-skill-improvement-roll) (default +1d4%) defined in the system settings. In the following dialog click `Apply` to confirm the changes.
 
-you can also enable the automatic skill marking in the automation menu. 
-
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-003424.png">
-
-when clicking the apply skill improvements a box will appear asking if its correct as to what will happen when you apply it. 
+> [!NOTE]
+> You can enable automatic skill marking in the Automation menu, see [Auto-Mark Skill Failure](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/System-Settings#auto-mark-skill-failure).
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-003545.png">
 
-then a chat card will appear confirming the result and the skills will now improve based on the roll. 
+A chat card displays the results.
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-003714.png">
 
