@@ -133,7 +133,7 @@ Tomes cover all books containing Rituals.
 - **Study Sanity Damage**: Sanity damage the Agent takes when studying the Tome (left: success, right: failure).
 - **Handler Notes**: Notes for the Handler.
 
-<img width="777" alt="Tome_01" src="https://github.com/user-attachments/assets/759952c8-2541-4b4d-afa5-a5ccff35d8ec" />
+<img width="775" alt="Tomes_01" src="https://github.com/user-attachments/assets/7f33bcca-f9be-42b6-9ccb-b901c33b57f3" />
 
 ## Weapon
 
