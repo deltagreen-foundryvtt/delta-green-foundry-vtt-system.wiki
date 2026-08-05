@@ -217,20 +217,13 @@ any items with a listed damage dice will be automatically sorted into the weapon
 
 ### Weapon Name
 
-The name category will contain the name of the weapon with a display picture identifying the type of weapon. 
-next to the weapon there is a dice roll button which will track automatically to the right skill needed to roll the d100 test to see if you succeed. for example a Medium pistol will roll firearms:
+Displays the weapon's name and type icon. Click the dice-roll button next to it to roll for attack against the linked skill or statistic (see [Weapons](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#weapon)). Example: a Medium Pistol rolls against Firearms.
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-182139.png">
 
-but if you use a melee weapon it will roll unarmed combat:
-
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-182405.png">
-
 ### Damage/Lethality
 
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-183411.png">
-
-In this category you will see the damage values. click to roll the damage die and it will produce the result in the chat. 
+Here you see the damage values. Click the dice-roll button to roll for damage.
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-184202.png">
 
@@ -238,14 +231,13 @@ If a damage roll includes a lethality rating as displayed here:
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-185505.png">
 
-You will know if a weapon has a lethality rating by it containing a percentage next to the damage dice. 
-when clicking on a weapon with a lethality rating a window will pop up asking if you want to choose between rolling just damage or go for the lethality roll. 
+If a weapon has both damage and lethality (e.g., submachine guns), the system asks whether to roll damage or lethality.
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-191904.png">
 
-The reason this occurs is because we do not yet have fire modes in the system yet. that will change in a future update. some guns like submachine guns and other machine guns have a semi automatic (normal damage) and full auto mode which engages the lethality rating.  
+The reason this occurs is because we do not yet have fire modes in the system yet. that will change in a future update.
 
-once lethality rating is selected the result will look like this:
+Once lethality rating is selected the result will look like this:
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-193907.png">
 
