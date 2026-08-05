@@ -308,7 +308,7 @@ For details on each item type, see [Gear](https://github.com/deltagreen-foundryv
 
 ## Psychological
 
-The Psychological tab displays the Agent's [Bonds](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#bond) as well as [Motivations and Disorders](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#motivation). These currently have no mechanical effect.
+The Psychological tab displays the Agent's [Bonds](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#bond) as well as [Motivations and Disorders](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#motivation). These currently have no mechanical effect. Only Active Effects on [Disorders](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#motivation) are active during an Acute Episode; their status is automatically toggled based on the Acute Episode checkbox on the Disorder.
 
 For Bonds you can now increase and decrease the bond score with the - or + where the score/ max is is. saving you from previously editing the score manually. 
 
