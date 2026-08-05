@@ -321,7 +321,7 @@ Record and describe your injuries here. Has no mechanical effect.
 
 ## Equipment
 
-This tab stores all of an Agent's equipment. For the Handler, it is divided into three sections: **Other Gear**, **Tomes**, and **Rituals**. Depending on the [Show HyperGeometry Settings](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/System-Settings#show-hypergeometry-settings), players may only see Other Gear.
+This tab stores all of an Agent's equipment. For the Handler, it is divided into three sections: **Other Gear**, **Tomes**, and **Rituals**. Depending on the [Show HyperGeometry Settings](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/System-Settings#show-hypergeometry-settings), players may only see **Other Gear**.
 
 Each section shows the item's name and equipped status. You can:
 - **Sort** items alphabetically or manually (drag-and-drop).
