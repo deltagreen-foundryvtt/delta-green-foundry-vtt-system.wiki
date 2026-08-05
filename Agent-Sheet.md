@@ -299,7 +299,8 @@ This tab stores all of an Agent's equipment. For the Handler, it is divided into
 
 Each section shows the item's name and equipped status. You can:
 - **Sort** items alphabetically or manually (drag-and-drop).
-- **Add** a new blank item.
+- **Add** a new blank item or drag an item from a compendium.
+- **Delete** items from the Actor.
 
 For details on each item type, see [Gear](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#gear), [Tomes](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#tome), and [Rituals](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#ritual).
 
