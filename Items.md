@@ -145,7 +145,7 @@ Weapons cover all items that can be used to attack.
 - **Skill**: A drop-down menu for selecting the skill or statistic used with the weapon (e.g., `Firearms` or `Unarmed Combat`).
 - **Armor Piercing**: The number of armor points the weapon ignores. This value appears on damage chat cards but is not applied automatically.
 - **Skill Modifier**: A percentage bonus or penalty applied to the selected skill (e.g., `20` or `-20`).
-- **Lethality %**: The weapon's lethality percentage. If a weapon has both damage and lethality, the system asks whether to roll damage or lethality.
+- **Lethality %**: The weapon's lethality percentage. If a weapon has both damage and lethality (e.g., submachine guns), the system asks whether to roll damage or lethality.
 - **Is Lethal**: Enable if the weapon is lethal. The weapon then checks for Lethality instead of rolling damage.
 - **Range**: The weapon's range. Has no mechanical effect.
 - **Kill Radius**: The kill radius in meters. Has no mechanical effect.
