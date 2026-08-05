@@ -23,39 +23,28 @@ Click the Display picture to upload your own to replace it.
 This is the area where you can type and state your name and profession.
 
 ### Stat Array
+
+Here you can view and manage your statistics. Clicking a stat (e.g. STR) rolls that score ×5, as per the rules.
+
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-222613.png">
 
-This is where you can view your statistics. The top description of the box will be how you roll your statistics. for example clicking on STR will roll STR score x5 (as per the rules). 
-
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-223208.png">
-
-the bottom number is where you can edit your statistics. 
-
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-223309.png">
-
-if you hover over the stat area you will be able to see this button: 
+To edit a statistic, overwrite the number directly or hover over the stat area to reveal the `edit` button:
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-223357.png">
 
-This button holds the menu were you can give your statistics their distinguishing features, i.e if a character has high int, maybe they study hard etc.
+In the menu that opens, you can add distinguishing features to your stats – for example, an Agent with high INT might be described as a diligent student.
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-223546.png">
  
 ### HP/WP/SAN
 
-The system automates most of the calculations on the sheet such as maximum HP/WP/SAN. 
+The system automatically calculates most values on the sheet, including maximum HP, WP, and SAN.
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-223710.png">
 
-`HP` shows the Agent's current and total HP, and the number next to the shield icon shows the Agent's armor value. Damage is still calculated manually, so always check how much damage the Agent takes. For example, a Kevlar vest with 3 armor displays a 3, meaning you subtract 3 damage.
-
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-225338.png">
-
-`WP` shows the Agent's current and total WP Points:
-
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-225500.png">
-
-`SAN` shows the Agent's current and maximum SAN if impacted or not by the unnatural skill. To roll for SAN click `SAN`:
+- **HP**: Current (left) and total (right) HP. The number next to the shield icon is the Agent's armor rating (the combined rating of all equipped [Armor items](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#armor)).
+- **WP**: Current (left) and total (right) Willpower Points.
+- **SAN**: Current (left) and maximum (right) Sanity. Click `SAN` to roll:
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-225736.png">
 
