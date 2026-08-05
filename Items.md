@@ -37,6 +37,9 @@ Armor covers all items with an **Armor Rating**, such as protective armor and he
 - **Description**: A description of the armor.
 - **Effects**: Active Effects can be attached to an item. Equipped items apply their Active Effects to the actor. See [Active Effects](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Active-Effects).
 
+<img width="390" alt="Armor_01" src="https://github.com/user-attachments/assets/e89b2250-7f5e-4cd6-9286-553cd2e091ff" />
+
+
 ## Bond
 
 A Bond consists of the following fields:
@@ -46,6 +49,8 @@ A Bond consists of the following fields:
 - **Max** (Read-only): The maximum value the `Score` can reach. It is set automatically to the Agent's Charisma.
 - **Relationship**: The Agent's relationship with the Bond.
 - **Description/Developments**: Additional details about the Bond.
+
+<img width="390" alt="Bond_01" src="https://github.com/user-attachments/assets/a955c7df-e4e8-4ed2-8594-9a2a2334812d" />
 
 ## Effect
 
@@ -61,6 +66,8 @@ Gear covers all types of equipment other than Armor and Weapons.
 - **Description**: A description of the item.
 - **Effects**: Active Effects can be attached to an item. Equipped items apply their Active Effects to the actor. See [Active Effects](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Active-Effects).
 
+<img width="390" alt="Gear_01" src="https://github.com/user-attachments/assets/f730f15a-d88a-4051-a590-aa7dac1a84d4" />
+
 ## Motivation
 
 Motivation items are used to track an Agent's motivations and disorders.
@@ -73,6 +80,8 @@ Motivation items are used to track an Agent's motivations and disorders.
 - **Description/Notes**: Details about the Motivation or disorder.
 - **Effects**: Active Effects attached to the Motivation or disorder. See [Active Effects](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Active-Effects).
 
+<img width="390" alt="Motivation_01" src="https://github.com/user-attachments/assets/65cf0bc7-fea0-49c3-9a62-6982a3e694fa" />
+
 ## Profession
 
 Profession items are required for the [Agent Creation Wizard](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Agent-creation). A Profession includes the following fields:
@@ -81,6 +90,8 @@ Profession items are required for the [Agent Creation Wizard](https://github.com
 - **Bonds**: The number of bond slots granted (1–5).  
 - **Description**: Details about the profession; compendium entries within the system should reference the Agent’s Handbook (for example, “See page 21 of the Agent’s Handbook.”).  
 - **Skills**: The profession’s fixed skills and selectable skill options.
+
+<img width="390" alt="Profession_01" src="https://github.com/user-attachments/assets/02f78845-85e4-4017-9040-595416396aa0" />
 
 ## Ritual
 
@@ -114,3 +125,5 @@ Weapons cover all items that can be used to attack.
 - **Ammo**: The amount of ammunition available. Has no mechanical effect.
 - **Description**: A description of the weapon.
 - **Effects**: Active Effects can be attached to an item. Equipped items apply their Active Effects to the actor. See [Active Effects](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Active-Effects).
+
+<img width="390" alt="Weapon_01" src="https://github.com/user-attachments/assets/dd1166e4-ce37-435a-a189-1ca8ae0c03b1" />
