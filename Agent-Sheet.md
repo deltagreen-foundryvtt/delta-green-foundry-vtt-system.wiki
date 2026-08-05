@@ -245,9 +245,9 @@ The chat card will display the leathality roll which is always 2d10s added toget
 
 ### Armor Piercing
 
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-194518.png">
+Armor Piercing indicates the number of armor points the weapon ignores. This value appears on damage chat cards but is not applied automatically.
 
-The Armor Piercing category indicates how much it can penetrate armor by the value given in this column. Currently it is not automated so you will have to manually account for it.
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-194518.png">
 
 ###  Add Weapon Button
 
@@ -257,12 +257,11 @@ Clicking this button will add a blank weapon like so :
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-194942.png">
 
-### Editing a Weapon and Deleting a Weapon
-If you click the edit icon it will open up the edit menu with fields you can fill in to customise the weapon and its parameters. 
+### Editing / Deleting Weapons
+
+Click the `edit` icon to modify a Weapon, or the trashcan to delete it from the Actor's sheet.
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-195319.png">
-
-you can delete a weapon by clicking the trashcan icon.
 
 ## Weapon Edit Panel
 
