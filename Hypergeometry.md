@@ -1,4 +1,4 @@
-This page explains how Rituals and Tomes are handled in Delta Green.
+This page explains how [Rituals](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#ritual) and [Tomes](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#tome) are handled in Delta Green.
 
 > [!NOTE]
 > The handling of rituals and tomes will be completely revised as part of an upcoming system update.
@@ -21,5 +21,9 @@ Per the rules in the Handler's Guide, the ritual skill is used (primarily) to ac
 
 ***
 ## Tomes
+
+To be done
+
+### Studying Tomes
 
 To be done
