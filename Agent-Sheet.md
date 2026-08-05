@@ -42,15 +42,15 @@ The system automatically calculates most values on the sheet, including maximum 
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-223710.png">
 
-- **HP**: Current (left) and total (right) HP. The number next to the shield icon is the Agent's armor rating (the combined rating of all equipped [Armor items](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#armor)).
-- **WP**: Current (left) and total (right) Willpower Points.
+- **HP**: Current (left) and maximum (right) HP. The number next to the shield icon is the Agent's armor rating (the combined rating of all equipped [Armor items](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#armor)).
+- **WP**: Current (left) and maximum (right) Willpower Points.
 - **SAN**: Current (left) and maximum (right) Sanity. Click `SAN` to roll:
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-225736.png">
 
 ### Luck Roll
 
-Click `Roll Luck` will send to chat a d100 test and if you roll beneath a 50 your luck succeeds. 
+Click `Roll Luck` will send to chat a d100 test and if you roll beneath a 50 your luck roll succeeds. 
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-230015.png">
 
@@ -58,33 +58,31 @@ Click `Roll Luck` will send to chat a d100 test and if you roll beneath a 50 you
 
 ## Sanity and Rest Panel
 
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-230257.png">
-
 In this part of the front panel you'll find the sanity and rest part of the sheet both with their respective tabs.
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-230257.png">
 
 ### Sanity Panel
 
 ### Breaking Point 
 
-In this area you will see the breaking point that is auto calculated based on your current San minus POW when you reach a breaking point you can click this button to reset to the new breaking point:
+The breaking point that is auto calculated based on your current SAN minus POW when you reach a breaking point you can click this button to reset to the new breaking point:
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-230833.png">
 
-it will reset to the new value based on your current stats to do with San and breaking points. Clicking resetting your breaking point will also clear your adaptions if you haven't reached three.
+it will reset to the new value based on your current stats to do with SAN and breaking points. Clicking resetting your breaking point will also clear your adaptions if you haven't reached three.
 
 ### Adaptions 
 
-In this area, mark any `SAN` loss caused by violence or helplessness.
+Here you can mark any `SAN` loss caused by violence or helplessness.
 
-Once all three are marked, the Agnet is now adapted to that type of sanity checks.
+Once all three are marked, the Agent is adapted to that type of sanity checks. This does not roll or update your statistics automatically, so you need to do that manually.
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-231154.png">
 
-Note that this does not yet roll or update your statistics automatically, so you still need to do that manually.
-
 ### Rest Panel
 
-The rest panel is where you will deal with exhaustion, rest and stimulant usage. 
+The rest panel deals with exhaustion, rest and stimulant usage. 
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-232032.png">
 
@@ -112,7 +110,7 @@ This box will be ticked if you roll on stimulants which will not remove the pena
 
 ### Rest
 
-clicking rest will clear any exhaustion, roll your 1d6 will power recovery into the chat and automatically add that back into your wp score.
+Clicking rest will clear any exhaustion, roll your 1d6 will power recovery into the chat and automatically add that back to the Agent’s WP score.
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-235159.png">
 
