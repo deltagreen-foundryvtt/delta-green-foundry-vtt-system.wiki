@@ -95,17 +95,40 @@ Profession items are required for the [Agent Creation Wizard](https://github.com
 
 ## Ritual
 
-to be done
+Rituals cover all hypergeometric Rituals.
 
 > [!NOTE]
-> The handling of rituals will be completely revised as part of an upcoming system update.
+> Ritual handling will be completely revised in an upcoming system update.
+
+- **Name**: The Ritual's name. New Rituals show `???` to indicate an unknown name. The Handler can reveal it via the blind icon.
+- **Study Time**: How long the Ritual takes to study. No mechanical effect.
+- **Activation Time**: How long the Ritual takes to activate. No mechanical effect.
+- **Activation Cost**: WP or POW the Actor must spend to activate the Ritual. No mechanical effect.
+- **Description**: A description of the Ritual.
+
+#### Ritual Handler-Only Panel
+- **Unnatural Skill Increase**: Percentage the Unnatural skill increases when studying the Ritual (e.g. 3).
+- **Learn SAN Damage**: Sanity damage the Agent takes when learning the Ritual (left: success, right: failure).
+- **Activation SAN Damage**: Sanity damage the Agent takes when casting the Ritual (left: success, right: failure).
+- **Handler Notes**: Notes for the Handler.
 
 ## Tome
 
-to be done
+Tomes cover all books containing Rituals.
 
 > [!NOTE]
-> The handling of tomes will be completely revised as part of an upcoming system update.
+> Tome handling will be completely revised in an upcoming system update.
+
+- **Name**: The Tome's name. New Tomes show `???` to indicate an unknown title. The Handler can reveal it via the blind icon.
+- **Language**: The Tome's language. No mechanical effect.
+- **Study Time**: How long the Tome takes to study. No mechanical effect.
+- **Description**: A description of the Tome.
+
+#### Tome Handler Only Panel
+- **Unnatural Skill Increase**: Percentage the Unnatural skill increases when studying the Tome (e.g. 3).
+- **Occult Skill Increase**: Percentage the Occult skill increases when studying the Tome (e.g. 5).
+- **Study Sanity Damage**: Sanity damage the Agent takes when studying the Tome (left: success, right: failure).
+- **Handler Notes**: Notes for the Handler.
 
 ## Weapon
 
