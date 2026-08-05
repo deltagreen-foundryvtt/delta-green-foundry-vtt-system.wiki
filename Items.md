@@ -78,7 +78,7 @@ Motivation items are used to track an Agent's motivations and disorders.
 - **Acute Episode**: Check if the Agent is having an acute episode.
 - **Disorder has been "Cured"**: Check if the disorder has been cured.
 - **Description/Notes**: Details about the Motivation or disorder.
-- **Effects**: [Active Effects](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Active-Effects) attached to the Motivation or disorder. AEs on Disorders are active only during an Acute Episode; their status is automatically toggled based on the Acute Episode checkbox in the Psychological tab.
+- **Effects**: [Active Effects](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Active-Effects) attached to the Motivation or disorder. AEs on Disorders are active only during an Acute Episode; their status is automatically toggled based on the Acute Episode checkbox on the Disorder.
 
 <img width="390" alt="Motivation_01" src="https://github.com/user-attachments/assets/65cf0bc7-fea0-49c3-9a62-6982a3e694fa" />
 
