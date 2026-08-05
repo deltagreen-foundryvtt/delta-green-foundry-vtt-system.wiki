@@ -211,9 +211,12 @@ this can be seen as a quicker way to import most popular weapons from the need t
  
 ### Weapons
 
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-181556.png">
+This area displays the Agent's [Weapon items](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#weapon), their Damage / Lethality, and Armor Piercing value.
 
-any items with a listed damage dice will be automatically sorted into the weapons area in the combat tab. 
+> [!Note]
+> This Armor Piercing value appears on damage chat cards but is not applied automatically.
+
+<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-181556.png">
 
 ### Weapon Name
 
@@ -223,31 +226,17 @@ Displays the weapon's name and type icon. Click the dice-roll button next to it 
 
 ### Damage/Lethality
 
-Here you see the damage values. Click the dice-roll button to roll for damage.
+Here you see the damage and lethality values. Click the dice-roll button to roll for damage.
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-184202.png">
 
-If a damage roll includes a lethality rating as displayed here: 
-
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-185505.png">
-
-If a weapon has both damage and lethality (e.g., submachine guns), the system asks whether to roll damage or lethality.
+If a weapon has both damage and lethality (e.g., submachine guns), the system asks whether to roll damage or lethality. This occurs because fire modes are not yet implemented, but they will be added in a future update.
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-191904.png">
 
-The reason this occurs is because we do not yet have fire modes in the system yet. that will change in a future update.
-
-Once lethality rating is selected the result will look like this:
+Once `Roll Lethality` is selected the result will look like this:
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-193907.png">
-
-The chat card will display the leathality roll which is always 2d10s added together, if they are below the lethality rating then the target dies, if over then they are added together to make the damage. 
-
-### Armor Piercing
-
-Armor Piercing indicates the number of armor points the weapon ignores. This value appears on damage chat cards but is not applied automatically.
-
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-194518.png">
 
 ###  Add Weapon Button
 
@@ -265,7 +254,7 @@ Click the `edit` icon to customise the weapon's properties, or the trashcan to d
 
 ## Armor
 
-This area displays your armor's name, armor rating, and equipped status. Equipped armor is indicated on chat cards.
+This area displays the Agent's [Armor items](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#armor), their armor rating, and equipped status. Equipped armor is indicated on chat cards.
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260804-234141.png">
 
