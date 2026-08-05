@@ -278,9 +278,9 @@ the + Add button will add a new blank piece of armor
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260804-234937.png">
 
-### Armor Edit Panel
+### Editing / Deleting Armor
 
-Click the `edit` icon to modify an Armor. For more information about the available options, see [Armor](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#armor).
+Click the `edit` icon to customise the armor's properties, or the trashcan to delete it from the Actor's sheet. For more information about the available options, see [Armor](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#armor).
 
 <img width="390" height="443" alt="Armor_01" src="https://github.com/user-attachments/assets/b5b4aa90-15cf-42dd-9b21-33b92f70f821" />
 
