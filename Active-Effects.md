@@ -38,7 +38,7 @@ Foundry processes AEs by priority, where higher numbers apply later and take pre
 
 ## Active Effects on Items
 
-AEs can be attached to an item, in which case the effect is applied to any actor while the item is equipped. AEs on [Disorders](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#motivation) are active only during an Acute Episode; their status is automatically toggled based on the Acute Episode checkbox on the Disorder.
+AEs can be attached to [Armor](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#armor) and [Weapons](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#weapon), in which case the effect is applied to any actor while the item is equipped. AEs on [Disorders](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#motivation) activate automatically during an Acute Episode (toggled by the **Acute Episode** checkbox on the Disorder).
 
 > [!NOTE]
 > See above for the `Attribute Key`, modification `Type`, and the corresponding `Value` and `Priority`.
