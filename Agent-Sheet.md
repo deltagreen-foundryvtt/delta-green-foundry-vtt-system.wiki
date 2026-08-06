@@ -308,13 +308,13 @@ For details on each item type, see [Gear](https://github.com/deltagreen-foundryv
 
 ## Psychological
 
-The Psychological tab displays the Agent's [Bonds](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#bond) as well as [Motivations and Disorders](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#motivation). These currently have no mechanical effect. Only [Active Effects](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Active-Effects) on [Disorders](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#motivation) are active during Acute Episodes; their status is automatically toggled based on the Acute Episode checkbox on the Disorder.
+The Psychological tab shows the Agent's [Bonds](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#bond), [Motivations, and Disorders](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#motivation). These have no mechanical effect on their own, but [Active Effects](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Active-Effects) attached to them can affect the Agent:
 
-For Bonds you can now increase and decrease the bond score with the - or + where the score/ max is is. saving you from previously editing the score manually. 
+- **Bonds**: No mechanical effect. Do not add Active Effects – they would apply directly to the Agent. Adjust the Bonds score on the sheet with `-` or `+`.
+- **Motivations**: Active Effects have no effect.
+- **Disorders**: Active Effects activate automatically during an Acute Episode (toggled by the **Acute Episode** checkbox).
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260805-192916.png">
-
-<img width="730" alt="Agent_Psychological" src="https://github.com/user-attachments/assets/2c8de229-ed63-42dd-87d2-11c92bdc311e" />
 
 ***
 
