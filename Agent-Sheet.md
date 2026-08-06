@@ -7,24 +7,18 @@ The Agent sheet is divided into several tabs.
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-221415.png">
 
 ## Front Panel
+
+The front panel keeps important rolls accessible while you browse other tabs.
+
+- **Agent Image**: Click the picture to upload your own.
+- **Agent**: Enter the Agent's name.
+- **PROFESSION (Rank)**: Enter the Agent's profession.
+
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-221936.png">
-
-The front panel is designed so that you can have important rolls always available and easily accessible while you flick through other tabs.
-
-### Display Picture
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-222427.png">
-
-Click the Display picture to upload your own to replace it. 
-
-### Name and Profession
-
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-222952.png">
-
-This is the area where you can type and state your name and profession.
 
 ### Stat Array
 
-Here you can view and manage your statistics. Clicking a stat (e.g. STR) rolls that score ×5, as per the rules.
+In the stat array you can view and manage the Agent's statistics. Clicking a stat (e.g. STR) rolls that score ×5, as per the rules.
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-222613.png">
 
@@ -32,7 +26,7 @@ To edit a statistic, overwrite the number directly or hover over the stat area t
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-223357.png">
 
-In the menu that opens, you can add distinguishing features to your stats – for example, an Agent with high INT might be described as a diligent student.
+In the following menu, you can add distinguishing features — for example, an Agent with high INT might be a diligent student.
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-223546.png">
  
