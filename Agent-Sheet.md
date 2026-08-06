@@ -328,6 +328,6 @@ The Personal tab displays personal information about the Agent. It has no mechan
 
 ## Effects
 
-The Effects tab displays all Active Effects that influence the Agent, either temporarily or permanently. For more information, see [Active Effects](https://foundryvtt.com/article/active-effects/).
+The Effects tab shows all Active Effects influencing the Agent – directly or through an item, temporarily or permanently. For details, see [Active Effects](https://foundryvtt.com/article/active-effects/).
 
 <img width="730" alt="Agent_Effects" src="https://github.com/user-attachments/assets/d528634e-d7a5-4a23-a23f-b5f1aa03bf2a" />
