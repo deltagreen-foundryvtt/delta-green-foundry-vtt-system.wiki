@@ -3,7 +3,7 @@ This page explains how to create an `Agent` using the `Agent Creation Wizard`. A
 * Click the `Actors` icon in the right sidebar menu.
 * Click `Create Actor` at the top of the Actors tab. By default, only Gamemasters can do this; players require the `Create Actors` permission ("Settings > Configure Settings > Core > User Permissions > Create Actors").
 * Enter the Agent's name.
-* Select the actor type: `Agent`.
+* Sect the actor type to `Agent`.
 * Click `Create Actor`.
 * Drag a [Profession item](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#profession) into the `PROFESSION (RANK)` field on the Agent sheet and follow the wizard's instructions.
 
