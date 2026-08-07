@@ -1,5 +1,8 @@
 This page explains how to create an actor using the `Delta Green Stat Block Parser`.
 
+> [!NOTE]
+> The `Delta Green Stat Block Parser` can import [items](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items) only to a limited extent. Items are difficult to parse, and attempting to process them correctly is a futile endeavour.
+
 * Click the `Actors` icon in the right sidebar menu.
 * Click `Delta Green Stat Block Parser` at the bottom of the Actors tab.
 * Select the actor type: `NPC`, `Unnatural`, or `Agent`.
@@ -7,7 +10,7 @@ This page explains how to create an actor using the `Delta Green Stat Block Pars
 * Click `PARSE` to create the actor.
 * Review and, if necessary, correct all of the actor's items (e.g., Weapons, Armor, Gear, Tomes, Rituals, Bonds, Motivations, and Disorders).
 
-> [!NOTE]
+> [!Important]
 > Only **Gamemasters** can use the `Delta Green Stat Block Parser`.
 
 ***
