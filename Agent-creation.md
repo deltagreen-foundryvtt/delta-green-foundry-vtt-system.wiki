@@ -1,4 +1,4 @@
-This page explains how to create an `Agent` using the `Agent Creation Wizard`. Alternatively, you can set up an Agent manually.
+This page explains how to create an `Agent` using the `Agent Creation Wizard`. Alternatively, you can set up an Agent manually or with the [Delta Green Stat Block Parser](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Stat-block-import).
 
 * Click the `Actors` icon in the right sidebar menu.
 * Click `Create Actor` at the top of the Actors tab. By default, only Gamemasters can do this; players require the `Create Actors` permission ("Settings > Configure Settings > Core > User Permissions > Create Actors").
