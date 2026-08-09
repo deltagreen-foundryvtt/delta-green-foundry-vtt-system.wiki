@@ -58,21 +58,8 @@ In this part of the front panel you'll find the sanity and rest part of the shee
 
 ### Sanity Panel
 
-### Breaking Point 
-
-The breaking point that is auto calculated based on your current SAN minus POW when you reach a breaking point you can click this button to reset to the new breaking point:
-
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-230833.png">
-
-it will reset to the new value based on your current stats to do with SAN and breaking points. Clicking resetting your breaking point will also clear your adaptions if you haven't reached three.
-
-### Adaptions 
-
-Here you can mark any `SAN` loss caused by violence or helplessness.
-
-Once all three are marked, the Agent is adapted to that type of sanity checks. This does not roll or update your statistics automatically, so you need to do that manually.
-
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260731-231154.png">
+- `Breaking Point`: The `Breaking Point` is auto-calculated as current SAN minus POW.  When a breaking point is reached, click the button to reset it to the new value based on your current SAN/POW stats.  Resetting also clears any Adaption marks if fewer than three are set. 
+- `Adaptions`: Mark up to three `SAN` losses caused by violence or helplessness.  Once all three are marked, the Agent is considered adapted to that type of sanity check.  This does not automatically roll or update statistics; changes must be applied manually.
 
 ### Rest Panel
 
@@ -120,29 +107,26 @@ Both options roll in chat, create an active effect to track the duration, and to
 
 ## Skills
 
+The Skills tab lists a Agent’s skill proficiencies. By default, skills appear in alphabetical rows; enabling [Sort Skills by Column](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/System-Settings#sort-skills-by-column) in the system settings reorganizes them into alphabetical columns. 
+
+- Click a skill name to roll a d100 test against its rating. 
+- The second column displays the skill rating (percentage). 
+- The third column contains failure checkboxes; ticking a box and clicking `Apply Skill Improvements` increases all checked skills by the configured [Default Skill Improvement Roll](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/System-Settings#default-skill-improvement-roll) (default +1d4%).
+
+> [!NOTE]
+> You can enable automatic skill marking in the Automation menu, see [Auto-Mark Skill Failure](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/System-Settings#auto-mark-skill-failure).
+
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-000958.png">
-
-The Skills tab is where you will find and store your skill proficiencies. you can change how they are sorted via the settings menu. to roll a skill click on the skill name. it will roll a d100 test and try to match the number specified in the secondary column. 
-
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-001309.png">
-
-The third column is for checking failure boxes. this is important for percentage progression from failing. the amount that a player will progress can be controlled via the system settings.  the bonus will only apply if the box is checked and ready for improvements.
-
-<img width="241" height="409" alt="image" src="https://github.com/user-attachments/assets/ab3f6b5f-ed45-47f4-ac94-6c5b005863bf" />
 
 ### Add Typed/Custom Skill
 
-Add Typed/Custom Skill is for adding skills that fall under the categories of art/craft/foreign language/military science/pilot/science and other where you can specify your own. 
+Use `Add Typed/Custom Skill` to create skills in the categories Art, Craft, Foreign Language, Military Science, Pilot, Science, or Other.  When adding such a skill, you specify the category and a custom subtype; the skill then appears under that category with the subtype shown in brackets (e.g., “Art (Painting)”).
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-001855.png">
 
-when adding a a type/custom skill it will present itself under the category then in brackets as the type of art or sub category for example.
-
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-002328.png">
-
 ### Special Training
 
-when you click add a special training a box will present itself asking for the name for the type of special training whether that be for a particular stat or a sub training speciality for a skill and they can also be applied to existing custom skills.
+Clicking `Add Special Training` opens a dialog to enter the training’s name. This can be a stat-specific training, a sub-specialty for a skill, or an addition to an existing custom skill.
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-002956.png">
 
@@ -203,26 +187,16 @@ this can be seen as a quicker way to import most popular weapons from the need t
  
 ### Weapons
 
-This area displays the Agent's [Weapon items](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#weapon), their Damage / Lethality, and Armor Piercing value.
+This section lists the Agent’s [Weapon items](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#weapon), showing each weapon’s name, Damage/Lethality, and Armor Piercing value.
 
-> [!Note]
-> This Armor Piercing value appears on damage chat cards but is not applied automatically.
+- **Weapon Name**: Shows the weapon’s name and type icon. Click the dice button to roll an attack against the linked skill or statistic (see [Weapons](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#weapon)). Example: a Medium Pistol uses Firearms.
+- **Damage/Lethality**: Displays the weapon’s damage and lethality values. Click the dice button to roll damage. 
+  - If a weapon has both damage and lethality (e.g., submachine guns), the system prompts you to choose which to roll.
+- **Armor Piercing**: The Armor Piercing value appears on damage chat cards but is **not applied automatically**.
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-181556.png">
 
-### Weapon Name
-
-Displays the weapon's name and type icon. Click the dice-roll button next to it to roll for attack against the linked skill or statistic (see [Weapons](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#weapon)). Example: a Medium Pistol uses Firearms.
-
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-182139.png">
-
-### Damage/Lethality
-
-Here you see the damage and lethality values. Click the dice-roll button to roll for damage.
-
-<img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-184202.png">
-
-If a weapon has both damage and lethality (e.g., submachine guns), the system asks whether to roll damage or lethality. This occurs because fire modes are not yet implemented, but they will be added in a future update.
+If a weapon has both damage and lethality (e.g., submachine guns), the system prompts you to choose which to roll:
 
 <img src="https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/images/20260801-191904.png">
 
