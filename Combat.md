@@ -37,7 +37,8 @@ Alternatively, you can attack in either of these ways:
 To roll damage, click the `damage roll` button on the attack chat card. Alternatively click the `dice icon` next to the weapon's damage/lethality value, but in that case critical damage will not be calculated automatically. Damage must be reduced manually.
 
 > [!IMPORTANT]
-> The Delta Green system does not currently let players damage another actor. With [Delta Green Automation](https://foundryvtt.com/packages/delta-green-automation), the Handler can set a target on the agent’s damage chat card and apply the damage to that target.
+> The Delta Green system does not currently let players damage another actor. 
+
 
 ### Armor
 
