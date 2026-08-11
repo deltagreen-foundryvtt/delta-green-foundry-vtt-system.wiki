@@ -8,7 +8,7 @@ This page explains how to create an `Agent` using the `Agent Creation Wizard`. A
 * Drag a [Profession item](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#profession) on the Agent sheet and follow the wizard's instructions.
 
 > [!NOTE]
-> There are currently no professions listed in the system or in the ‘Agent’s Handbook’.
+> The next system update will add basic professions from the Agent's Handbook to the Delta Green folder in the `Compendium Packs` tab.
 
 > [!IMPORTANT]
 > All Delta Green sheets are designed for use with the **Light application theme** ("Settings > Configure Settings > Core > User Interface > Applications > Light"). The Dark theme is not currently supported.
