@@ -5,7 +5,7 @@ This page explains how to create an `Agent` using the `Agent Creation Wizard`. A
 * Enter the Agent's name.
 * Sect the actor type to `Agent`.
 * Click `Create Actor`.
-* Drag a [Profession item](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#profession) into the `PROFESSION (RANK)` field on the Agent sheet and follow the wizard's instructions.
+* Drag a [Profession item](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Items#profession) on the Agent sheet and follow the wizard's instructions.
 
 > [!NOTE]
 > There are currently no professions listed in the system or in the ‘Agent’s Handbook’.
