@@ -46,7 +46,7 @@ A Bond consists of the following fields:
 
 - **Name**: The name of the Bond.
 - **Score**: Represents the strength of the relationship between the agent and the Bond. A higher score indicates a stronger relationship. The `Score` cannot exceed the `Max` value and is automatically reduced when `Max` decreases.
-- **Max** (Read-only): The maximum value the `Score` can reach. It is set automatically to the Agent's Charisma.
+- **Max** (Read-only): The maximum value the `Score` can reach. It is set automatically to the Agent's Charisma and displayed only on the [Psychological tab](https://github.com/deltagreen-foundryvtt/delta-green-foundry-vtt-system/wiki/Agent-Sheet#psychological) of the Agent Sheet.
 - **Relationship**: The Agent's relationship with the Bond.
 - **Description/Developments**: Additional details about the Bond.
 
